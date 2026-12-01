@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8eeee;
+    color: #4b1427;
+}
+header {
+    background-color: #720027;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+.banner {
+    background-color: #720027;
+    color: white;
+    padding: 50px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.banner img {
+    width: 250px;
+    border-radius: 10px;
+}
+.conteudo {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+.coluna-principal {
+    flex: 2;
+}
+.resumo {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+.doce {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.doce img {
+    width: 100%;
+    border-radius: 8px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #c9a5ad;
+    border-radius: 5px;
+}
+button {
+    background-color: #720027;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a52a50;
+}
+footer {
+    background-color: #720027;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
