@@ -3,19 +3,15 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 :root {
-    /*cores*/
     --cor-rosaclaro: #FFE6F0;
     --cor-rosachoque: #FFB8D2;
     --cor-vinho: #4C2334;
     --cor-vermelha: #C11B2C;
 }
-
 body{
     background-color: var(--cor-rosaclaro);
 }
-  /*CABEÇALHO*/
 .cabeçalho{
     display: flex;
     background-color: var(--cor-vinho);
@@ -27,7 +23,6 @@ body{
     top: 0;
     z-index: 1000;
 }
-  /*BARRA DE NAVEGAÇAO*/
 .navbar ul{
     display: flex;
     justify-content: center;
@@ -35,47 +30,37 @@ body{
     gap: 8px;
     list-style-type: none;
 }
-
 .navbar a{
     display: flex;
     align-items: center;
     justify-content: center;
 }
-
 #icone-sacola{
     width: 13px;
     height: 13px;
 }
-
 #icone-estrela{
     width: 20px;
     height: 20px;  
     margin-bottom: 2px;
 }
-
 #logo{
     padding: 12px;
     margin-top: 8px;
     margin-bottom: 5px;
     margin-left: -26px;
 }
-
-  /*INICIO DO SITE*/
 .inicio-site{
     text-align: center;
     padding: 10px;
 }
-
-
 .inicio-site h1{
     color: var(--cor-vinho);
 }
-
 .inicio-site h2{
     font-size: 17px;
     color: var(--cor-vermelha);
 }
-
 .inicio-site p{
     margin: 4px auto 0 auto;
     color: var(--cor-vinho);
@@ -83,7 +68,6 @@ body{
     text-align: justify;
     width: 325px;
 }
-
 .botoes-inicio{
     display: flex;
     justify-content: center;
@@ -93,7 +77,6 @@ body{
     margin-top: 2px;
     margin-bottom: 6px;
 }
-
 .botoes-inicio a {
     text-decoration: none;
     border: 1px solid var(--cor-vinho);
@@ -103,16 +86,13 @@ body{
     width: 155px;
     text-align: center;
 }
-
 #cardapio{
     background-color: var(--cor-vinho);
     color: var(--cor-rosaclaro);
 }
-
 #historia{
     color: var(--cor-vinho);
 }
-
 .imagem-inicial{
     display: flex;
     justify-content: center;
@@ -120,17 +100,14 @@ body{
     padding: 0 20px;
     margin: 20px;
 }
-
 .imagem-inicial img{
     max-width: 100%;
     height: auto;
     display: block;
 }
-
 .seçao-topo{
     padding-bottom: 30px;
 }
-  /*PRODUTOS MAIS VENDIDOS*/
 .seçao-produtos{
     background-color: var(--cor-rosachoque);
     padding-top: 1px;
@@ -152,7 +129,6 @@ body{
     position: relative;
     z-index: 10px;
 }
-
 .seçao-produtos .elipse h2{
     color: var(--cor-rosachoque);
     font-size: 14px;
@@ -161,7 +137,6 @@ body{
     margin: 0;
     padding: 25px;
 }
-
 .subtitulo-produtos p{
     color: var(--cor-vinho);
     text-align: center;
