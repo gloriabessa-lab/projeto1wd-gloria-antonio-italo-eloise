@@ -12,13 +12,13 @@
 body{
     background-color: var(--cor-rosaclaro);
 }
-.cabeçalho{
+.cabecalho{
     display: flex;
     background-color: var(--cor-vinho);
     justify-content: space-between;
     align-items: center;
-    height: 25px;
-    padding: 0px;
+    height: 34px;
+    padding: 0 12px;
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -36,18 +36,17 @@ body{
     justify-content: center;
 }
 #icone-sacola{
-    width: 13px;
-    height: 13px;
+    width: auto;
+    height: 15px;
 }
 #icone-estrela{
-    width: 20px;
-    height: 20px;  
-    margin-bottom: 2px;
+    width: auto;
+    height: 18px;  
 }
 #logo{
     padding: 12px;
     margin-top: 8px;
-    margin-bottom: 5px;
+    margin-bottom: 7px;
     margin-left: -26px;
 }
 .inicio-site{
@@ -127,7 +126,7 @@ body{
     align-items: center;
     text-align: center;
     position: relative;
-    z-index: 10px;
+    z-index: 10;
 }
 .seçao-produtos .elipse h2{
     color: var(--cor-rosachoque);
