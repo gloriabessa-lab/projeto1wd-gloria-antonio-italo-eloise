@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Destinos Doces</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Alike&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
@@ -14,11 +17,19 @@
         
         <nav class="navbar">
             <ul>
-                <li>
-                    <a href="imagens/Shopping bag.svg">
-                    <img id="icone-sacola" src="imagens/Shopping bag.svg" alt="Sacola"> 
+                <!-- para o celular -->
+                <li class="so-celular">
+                    <a href="#encomenda" aria-label="Ir para encomenda">
+                    <img class="icone-sacola" src="imagens/Shopping bag.svg" alt="Sacola"> 
                     </a>
                 </li>
+                <!-- para tablet e not -->
+                 <li class="so-pc">
+                    <a href="encomenda.html" aria-label="Abrir página de encomenda">
+                    <img class="icone-sacola" src="imagens/Shopping bag.svg" alt="Sacola"> 
+                    </a>
+                </li>
+
                 <li>
                     <a href="imagens/estrela.svg">
                     <img id="icone-estrela" src="imagens/estrela.svg" alt="Estrela rosa"> 
@@ -28,12 +39,14 @@
         </nav>
     </header>
     <main>  
-        <div class="seçao-topo">
+        <section class="secao-topo">
             <div class="inicio-site">
-                <h1>Um destino, <br> mil sabores.</h1>
-                <h2>Onde o mundo se encontra em forma de doce</h2>
-                <p>Tradição e inovação celebram a diversidade de culturas com sofisticação
-                e acolhimento em cada mordida.</span></p>
+                <div class="bloco-texto-inicio">
+                    <h1>Um destino, <br> mil sabores.</h1>
+                    <h2>Onde o mundo se encontra em forma de doce</h2>
+                    <p>Tradição e inovação celebram a diversidade de culturas com sofisticação
+                    e acolhimento em cada mordida.</p>
+                </div>
             </div>
 
             <div class="botoes-inicio">
@@ -44,8 +57,8 @@
              <div class="imagem-inicial">
                 <img src="imagens/doce_inicial.png" alt="Foto de brigadeiros coloridos" width="310" height="340">
             </div>
-        </div>
-        <div class="seçao-produtos">
+        </section>
+        <section class="secao-produtos">
             <div class="elipse"> 
                 <h2>Nossos Produtos <br> Mais Amados</h2>
             </div>
@@ -71,8 +84,21 @@
                     <p>4 unidades seila oq</p>
                     <p>R$ 7,00</p>
                 </div>
+                <div class="so-pc">
+                    <img src="imagens/macaron.jpg" alt="macaron">
+                     <h3>Bombom</h3>
+                    <p>4 unidades seila oq</p>
+                    <p>R$ 7,00</p>
+                </div>
+                <div class="so-pc">
+                    <img src="imagens/macaron.jpg" alt="macaron">
+                     <h3>Bombom</h3>
+                    <p>4 unidades seila oq</p>
+                    <p>R$ 7,00</p>
+                </div>
             </div>
-            <div class="seçao-cardapio">
+        </section>    
+            <section class="secao-cardapio">
                     <h2>Cardápio por Categoria</h2>
                 <div>
                     <img src="imagens/macaron.jpg" alt="doces">
@@ -86,8 +112,8 @@
                     <img src="imagens/macaron.jpg" alt="doces">
                     <a href="Dooces estrangeiros">Doces Premium</a>
                 </div>
-            </div>
-            <div class="galeria">
+            </section>
+            <section class="galeria">
                 <h2>Galeria</h2>
                 <div class="grade-galeria">
                     <img src="imagens/macaron.jpg" alt="doce">
@@ -98,48 +124,163 @@
 
                     <a href="galeria.html" class="btn-ver-tudo">Ver tudo &rarr;</a>
                 </div>
-            </div>
-            <div class="encomenda_inicio">
-                <h2>Faça a sua encomenda</h2>
-                <p>Preencha o formulário e entraremos em contato em até 2 horas para confirmar o seu pedido.</p>
-                <ul>
-                    <li><img src="imagens/checagem.svg"> Encomendas realizas em até 48 horas de antecedência.</li>
-                    <li><img src="imagens/checagem.svg"> Entregamos em toda a região metropolitana.</li>
-                </ul>
-                <div class="encomenda">
-                    <h3>Nome Completo</h3>
-                    <div class="barra"></div>
-                    <h3>Categorias</h3>
-                    <div class="barra">
-                        <h4><img src="imagens/bolinha_encomenda.svg">Doces Tradicionais</h4>
-                        <h4><img src="imagens/bolinha_encomenda.svg"> Doces Premium</h4>
-                        <h4><img src="imagens/bolinha_encomenda.svg"> Doces Estrangeiros</h4>
-                    </div>
-                    <h3>Especificações</h3>
-                    <div class="barra"></div>
-                    <h3>Endereço</h3>
-                    <div class="barra"></div>
-                    <h3>WhatsApp</h3>
-                    <div class="barra"></div>
-                    <div class="botao"><p>Encomenda</p></div>
-                </div>
-                <div class="localizacao">
-                    <div id="fundo">
-                        <img src="imagens/estabelecimento oficial 1.svg">
-                    </div>
-                    <ul>
-                        <li>Destinos Doces - Unidade  Ponta Negra</li>
-                        <li>Rua Doutor Manoel Augusto Bezerra, 550 - Loja 03</li>
-                        <li>Ponta Negra - Natal/RN</li>
-                        <li>CEP: 59090-080</li>
+            </section>
+           <!-- inicio do form encomenda -->
+            <section id="encomenda"  class="encomenda so-celular">
+                <div class="cabecalho-encomenda">
+                    <h2>Faça a sua encomenda</h2>
+                    <p class="subtitulo-encomenda">Preencha o formulário e entraremos em contato em até 2 horas para confirmar o seu pedido.</p>
+                    <ul class="avisos-encomenda">
+                        <li> <img src="imagens/checagem.svg" alt="">Encomendas realizadas em até 48 horas de antecedência.</li>
+                        <li> <img src="imagens/checagem.svg" alt="">Entregamos em toda a região metropolitana.</li>
                     </ul>
                 </div>
-            </div>
-        </div>
-        <footer>
-            <p>Instagram @Destinosdoces</p>
-            <p>Destinos Doces • © 2026 • Natal - RN</p>
-        </footer>
+                <form action="/enviar-encomenda" method="post" id="form-encomenda">
+                    <fieldset>
+                        <legend>Faça a sua encomenda</legend>
+                        <div class="campo">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required minlength="3">
+                        </div>
+                        <!-- categorias -->
+                        <div class="campo">
+                            <span class="titulo-grupo">Categorias</span>
+                            <div class="caixa-categorias">
+                                <!-- categoria_1: doces tradicionais -->
+                                <div class="item-categoria">
+                                    
+                                    <input type="radio" id="cat-trad" name="categoria" value="tradicionais" required>
+                                    <label for="cat-trad">Doces Tradicionais</label>
+                                      
+                                    <div class="sub-opcoes">
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="trad-1" name="doces[]" value="Brigadeiro Clássico de Colher - R$ 3,00">
+                                            <label for="trad-1">Brigadeiro Clássico de Colher - <strong>R$ 3,00 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="trad-2" name="doces[]" value="Beijinho de Coco Queimado - R$ 3,00">
+                                            <label for="trad-2">Beijinho de Coco Queimado - <strong>R$ 3,00 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="trad-3" name="doces[]" value="Cajuzinho Artesanal - R$ 3,50">
+                                            <label for="trad-3">Cajuzinho Artesanal - <strong>R$ 3,50 (unidade)</strong></label>
+                                        </div>  
+                                         <div class="linha-doce">
+                                            <input type="checkbox" id="trad-4" name="doces[]" value="Casadinho Afetivo - R$ 3,50">
+                                            <label for="trad-4">Casadinho Afetivo - <strong>R$ 3,50 (unidade)</strong></label>
+                                        </div>  
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="trad-5" name="doces[]" value="Quindim Brilhante - R$ 4,50">
+                                            <label for="trad-5">Quindim Brilhante - <strong>R$ 4,50 (unidade)</strong></label>
+                                        </div>  
+                                    </div>
+                                </div>
+
+                                <!-- categoria_2: premium -->
+                                <div class="item-categoria">
+                                    
+                                    <input type="radio" id="cat-prem" name="categoria" value="premium">
+                                    <label for="cat-prem">Doces Premium</label>
+                            
+                                    <div class="sub-opcoes"> 
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="prem-1" name="doces[]" value="Brigadeiro Belga Callebaut - R$ 5,50">
+                                            <label for="prem-1">Brigadeiro Belga Callebaut - <strong>R$ 5,50 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="prem-2" name="doces[]" value="Bombom Aberto de Morango Fresco - R$ 6,50">
+                                            <label for="prem-2">Bombom Aberto de Morango Fresco - <strong>R$ 6,50 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="prem-3" name="doces[]" value="Ninho Trufado com Nutella - R$ 5,50">
+                                            <label for="prem-3">Ninho Trufado com Nutella - <strong>R$ 5,50 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="prem-4" name="doces[]" value="Esfera de Pistache Siciliano - R$ 7,00">
+                                            <label for="prem-4">Esfera de Pistache Siciliano - <strong>R$ 7,00 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="prem-5" name="doces[]" value="Camafeu de Nozes Caramelizado - R$ 6,50">
+                                            <label for="prem-5">Camafeu de Nozes Caramelizado - <strong>R$ 6,50 (unidade)</strong></label>
+                                        </div>
+                                    </div>
+                                </div>   
+
+                                     <!-- categoria_3: estrangeiros -->
+                                <div class="item-categoria">     
+                                
+                                    <input type="radio" id="cat-est" name="categoria" value="estrangeiros">
+                                    <label for="cat-est">Doces Estrangeiros</label>
+                                
+                                    <div class="sub-opcoes">
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="est-1" name="doces[]" value="Macaron Francês - R$ 7,50">
+                                            <label for="est-1">Macaron Francês - <strong>R$ 7,50 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="est-2" name="doces[]" value="Cannoli Siciliano - R$ 9,00">
+                                            <label for="est-2">Cannoli Siciliano - <strong>R$ 9,00 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="est-3" name="doces[]" value="Alfajor Porteño - R$ 8,00">
+                                            <label for="est-3">Alfajor Porteño - <strong>R$ 8,00 (unidade)</strong></label>
+                                        </div>
+                                         <div class="linha-doce">
+                                            <input type="checkbox" id="est-4" name="doces[]" value="Pastel de Belém - R$ 8,50">
+                                            <label for="est-4">Pastel de Belém - <strong>R$ 8,50 (unidade)</strong></label>
+                                        </div>
+                                        <div class="linha-doce">
+                                            <input type="checkbox" id="est-5" name="doces[]" value="Mochi de Matchá com Chocolate Branco - R$ 9,50">
+                                            <label for="est-5">Mochi de Matchá com Chocolate Branco - <strong>R$ 9,50 (unidade)</strong></label>
+                                        </div>
+                                    </div>
+                                </div>    
+                               
+                            </div>
+                        </div>
+                        <div class="campo">
+                            <label for="especificacoes">Especificações</label>
+                            <textarea id="especificacoes" name="especificacoes" rows="3" placeholder="Detalhes do seu pedido..." required></textarea>
+                        </div>
+                        <div class="campo">
+                            <label for="endereco">Endereço</label>
+                            <input type="text" id="endereco" name="endereco" placeholder="Rua, número e bairro" required>
+                        </div>
+                        <div class="campo">
+                            <label for="whatsapp">WhatsApp</label>
+                            <input type="tel" id="whatsapp" name="whatsapp" placeholder="(84) 99999-9999" required pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}">
+                        </div>
+                        <div class="campo">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                        </div>
+                        <div class="campo">
+                            <label for="entrega">Forma de entrega</label>
+                            <select id="entrega" name="entrega" required>
+                                <option value="">Escolha a forma de entrega</option>
+                                <option value="retirada">Retirar no local</option>
+                                <option value="delivery">Entrega (Delivery)</option>
+                            </select>
+                        </div>
+                    </fieldset>
+                    <div class="grupo-botoes">
+                        <button type="submit" class="btn-enviar">Encomenda</button>
+                        <button type="reset" class="btn-apagar">Limpar</button>
+                    </div>
+                </form>
+            </section>  
+           <!-- fim do form encomenda -->
+            <section class="localizacao">
+                <img src="imagens/estabelecimento oficial 1.svg" alt="Fachada da confeitaria Destinos Doces">
+                <p>Destinos Doces - Unidade Ponta Negra</p>
+                <p>Rua Doutor Manoel Augusto Bezerra, 550 - Loja 03</p>
+                <p>Ponta Negra - Natal/RN</p>
+                <p>CEP: 59090-080</p>
+            </section>
     </main> 
+    <footer>
+        <p>Instagram @Destinosdoces</p>
+        <p>Destinos Doces • © 2026 • Natal - RN</p>
+    </footer>
 </body>
 </html>
