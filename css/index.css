@@ -315,12 +315,12 @@ body{
 }
   /*FORMULARIO-ENCOMENDA*/
 .encomenda{ 
-    width: 366px;
+g    width: 100%;
     max-width: 100%;
-    margin: 24px auto;
+    margin: 24px 0 0 0;
     background-color: var(--cor-rosachoque);
-    border-radius: 36px;
-    padding: 26px 14px 18px 14px;
+    border-radius: 36px 36px 0 0;
+    padding: 28px 16px 12px 16px;
     font-family: var(---fonte-texto);
     color: var(--cor-vermelha);
     text-align: left;
@@ -566,4 +566,58 @@ html{
         width: 98%;
         max-width: 560px;
     }
+}
+
+/*secao localizacao */
+.localizacao{
+    position: relative;
+    width: 100%;
+    margin: -2px 0 28px 0;
+    background-color: var(--cor-rosachoque);
+    border-radius: 0 0 60px 60px;
+    padding: 28px 24px 44px 24px;
+    font-family: var(---fonte-texto);
+    overflow: hidden;
+    z-index: 1;
+}
+.localizacao::before{
+    content: "";
+    position: absolute;
+    top: 12px;
+    right: 0;
+    width: 84%;
+    height: 195px;
+    background-color: var(--cor-vinho);
+    z-index: -1;
+}
+.localizacao img{
+    display: block;
+    width: 100%;
+    max-width: 312px;
+    height: auto;
+    border-radius: 16px;
+    margin: 0 auto 12px auto;
+}
+.localizacao p{
+    max-width: 312px;
+    margin: 0 auto 2px auto;
+    color: var(--cor-vinho);
+    font-size: 0.72rem;
+    line-height: 1.35;
+    text-align: left;
+    font-family: var(---fonte-texto);
+    font-weight: bold;
+}
+footer{
+    background-color: var(--cor-vinho);
+    color: var(--cor-rosachoque);
+    font-family: var(---fonte-texto);
+    text-align: center;
+    padding: 16px 12px;
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+footer p{
+    margin: 0;
+    font-weight: 600;
 }
