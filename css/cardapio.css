@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap");
+
+:root {
+  --vinho: #5d031e;
+  --vinho-escuro: #430215;
+  --rosa-antigo: #8d3b50;
+  --rosa-claro: #f4e6e9;
+  --blush: #ebd7dc;
+  --fundo: #fbf6f5;
+  --branco: #ffffff;
+  --texto: #4a2530;
+  --texto-suave: #7a545f;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.container {
+  width: min(1080px, 90%);
+  margin: 0 auto;
+}
+.site-header {
+  background-color: var(--vinho);
+  color: var(--branco);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+.header-inner {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.brand {
+  display: flex;
+  flex-direction: column;
+}
+.brand-logo {
+  font-family: "Alex Brush", cursive;
+  font-size: 2rem;
+  line-height: 1;
+}
