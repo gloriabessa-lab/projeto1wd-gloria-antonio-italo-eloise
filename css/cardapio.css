@@ -437,3 +437,32 @@ a {
         font-size: 14px;
     }
 }
+/* footer CELULAR */
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-vinho);
+    color: var(--cor-rosachoque);
+    font-family: var(--fonte-texto);
+    text-align: center;
+    height: 34px;
+    padding: 0px 12px;
+    font-size: 0.65rem;
+    line-height: 1.2;
+}
+footer p{
+    margin: 0;
+    font-weight: 600;
+}
+/* footer TABLET */
+footer{
+        height: 48px;
+        font-size: 0.78rem;
+    }
+/* footer NOT/COMPUTADOR */
+.footer{
+        height: 54px;
+        font-size: 0.85rem;
+    }
