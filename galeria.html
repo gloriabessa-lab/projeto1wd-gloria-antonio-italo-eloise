@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galeria | Destinos Doces</title>
+
+    <!-- FONTES DO PROJETO -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alike&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS DA GALERIA -->
+    <link rel="stylesheet" href="galeria.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <a href="index.html" aria-label="Destinos Doces - início">
+            <img id="logo"
+                src="imagens/logo_doces.svg"
+                alt="Destinos Doces"
+                width="120"
+                height="62">
+        </a>
+
+        <nav class="navbar">
+            <ul>
+
+                <li class="so-celular">
+                    <a href="#encomenda" aria-label="Ir para encomenda">
+                        <img class="icone-sacola"
+                            src="imagens/shopping_bag.svg"
+                            alt="Fazer encomenda">
+                    </a>
+                </li>
+
+                <li class="so-celular">
+                    <a href="avaliacoes.html" aria-label="Ver avaliações">
+                        <img id="icone-estrela"
+                            src="imagens/estrela.svg"
+                            alt="Ver avaliações">
+                    </a>
+                </li>
+
+                <li class="so-pc">
+                    <a href="index.html">Início</a>
+                </li>
+
+                <li class="so-pc">
+                    <a href="cardapio.html">Explorar Cardápio</a>
+                </li>
+
+                <li class="so-pc">
+                    <a href="encomenda.html">Montar Pedido</a>
+                </li>
+
+                <li class="so-pc">
+                    <a href="avaliacoes.html">Avaliação</a>
+                </li>
+
+                <li class="so-pc">
+                    <a href="historia.html">Nossa História</a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- SEÇÃO GALERIA -->
+    <section class="secao-galeria" id="galeria">
+
+        <div class="galeria-container">
+
+            <h2 class="titulo-galeria">Galeria</h2>
+
+            <!-- DOCES TRADICIONAIS -->
+            <h3 class="titulo-categoria">Doces Tradicionais</h3>
+
+            <div class="galeria-grid" id="galeriaGrid">
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Brigadeiro Clássico">
+                    <img src="imagens/brigadeiro_de_colher.jpg" alt="Brigadeiro Clássico de Colher">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Beijinho">
+                    <img src="imagens/beijinhococo.jpeg" alt="Beijinho de Coco">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Cajuzinho">
+                    <img src="imagens/cajuzinh.jpeg" alt="Cajuzinho Artesanal">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Casadinho">
+                    <img src="imagens/casadinho.jpeg" alt="Casadinho Afetivo">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Quindim">
+                    <img src="imagens/quindim.jpeg" alt="Quindim Brilhante">
+                </button>
+
+            </div>
+
+
+            <!-- DOCES PREMIUM -->
+            <h3 class="titulo-categoria">Doces Premium</h3>
+
+            <div class="galeria-grid">
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Brigadeiro Belga">
+                    <img src="imagens/brigadeirobelga.jpeg" alt="Brigadeiro Belga">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Bombom de Morango">
+                    <img src="imagens/morango.jpeg" alt="Bombom de Morango">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Ninho Trufado com Nutella">
+                    <img src="imagens/ninhocmnutella.jpeg" alt="Ninho Trufado com Nutella">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Pistache">
+                    <img src="imagens/pistache.jpeg" alt="Doce de Pistache">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Camafeu">
+                    <img src="imagens/cafameu.jpeg" alt="Camafeu de Nozes">
+                </button>
+
+            </div>
+
+
+            <!-- DOCES ESTRANGEIROS -->
+            <h3 class="titulo-categoria">Doces Estrangeiros</h3>
+
+            <div class="galeria-grid">
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Macaron">
+                    <img src="imagens/macaron.jpeg" alt="Macaron Francês">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Cannoli">
+                    <img src="imagens/italiacannoli.jpeg" alt="Cannoli Siciliano">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Alfajor">
+                    <img src="imagens/alfajor.jpeg" alt="Alfajor Argentino">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Pastel de Belém">
+                    <img src="imagens/pastel_de_belem.jpg" alt="Pastel de Belém">
+                </button>
+
+                <button class="item-galeria" type="button" aria-label="Ampliar Mochi">
+                    <img src="imagens/mochi.jpg" alt="Mochi Japonês">
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MODAL DA GALERIA -->
+    <div class="modal-galeria"
+        id="modalGaleria"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Visualização das fotos da galeria"
+        aria-hidden="true">
+
+        <button class="fechar-modal"
+            id="fecharModal"
+            type="button"
+            aria-label="Fechar galeria">
+            &times;
+        </button>
+
+        <button class="navegar-modal anterior"
+            id="fotoAnterior"
+            type="button"
+            aria-label="Foto anterior">
+            &#10094;
+        </button>
+
+        <div class="modal-conteudo">
+
+            <div class="imagem-modal-container">
+                <img id="imagemAmpliada" src="" alt="">
+            </div>
+
+            <p id="legendaFoto"></p>
+
+        </div>
+
+        <button class="navegar-modal proxima"
+            id="proximaFoto"
+            type="button"
+            aria-label="Próxima foto">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Instagram @Destinosdoces</p>
+        <p>Destinos Doces • © 2026 • Natal - RN</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="galeria.js"></script>
+
+</body>
+</html>
+```

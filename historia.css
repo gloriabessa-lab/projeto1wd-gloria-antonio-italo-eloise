@@ -1,0 +1,176 @@
+
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+.pagina-historia {
+    width: 100%;
+    overflow: hidden;
+    font-family: 'Open Sans', sans-serif;
+    color: #4C2334;
+}
+
+/* ===== BANNER ===== */
+
+.banner-historia {
+    position: relative;
+    width: 100%;
+    min-height: 250px;
+    overflow: hidden;
+
+    background-color: #4C2334;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 30px 20px;
+}
+
+.banner-conteudo span {
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.banner-conteudo h1 {
+    font-family: 'Alike', serif;
+    font-size: 48px;
+    margin: 18px 0;
+}
+
+.banner-conteudo p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ===== SEÇÕES DA HISTÓRIA ===== */
+
+.historia-secao {
+    max-width: 1150px;
+    margin: auto;
+    padding: 85px 35px;
+
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.historia-imagem {
+    flex: 1;
+    min-width: 0;
+}
+
+.historia-imagem img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+.historia-texto {
+    flex: 1;
+    min-width: 0;
+}
+
+.historia-etiqueta {
+    color: #AA1424;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.historia-texto h2 {
+    font-family: 'Alike', serif;
+    font-size: 32px;
+    line-height: 1.4;
+    margin: 15px 0 22px;
+    color: #4C2334;
+}
+
+.historia-texto p {
+    font-size: 14px;
+    line-height: 2;
+    color: #68545C;
+    margin-bottom: 15px;
+}
+
+/* ===== SEÇÃO ALTERNADA ===== */
+
+.historia-invertida {
+    flex-direction: row-reverse;
+    max-width: none;
+    padding-left: max(35px, calc((100% - 1080px) / 2));
+    padding-right: max(35px, calc((100% - 1080px) / 2));
+    background-color: #FFE6F0;
+}
+
+/* ===== ENCERRAMENTO ===== */
+
+.historia-final {
+    background-color: #4C2334;
+    color: white;
+    text-align: center;
+    padding: 75px 25px;
+}
+
+.historia-final span {
+    color: #FFB8D2;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.historia-final h2 {
+    font-family: 'Alike', serif;
+    font-size: 30px;
+    line-height: 1.5;
+    max-width: 720px;
+    margin: 20px auto;
+}
+
+.historia-final p {
+    color: #FFE6F0;
+    font-size: 13px;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+
+@media (max-width: 768px) {
+
+    .banner-historia {
+        min-height: 210px;
+    }
+
+    .banner-conteudo h1 {
+        font-size: 36px;
+    }
+
+    .banner-conteudo p {
+        font-size: 13px;
+    }
+
+    .historia-secao,
+    .historia-invertida {
+        flex-direction: column;
+        padding: 50px 25px;
+        gap: 30px;
+    }
+
+    .historia-imagem {
+        width: 100%;
+    }
+
+    .historia-imagem img {
+        height: 270px;
+    }
+
+    .historia-texto h2 {
+        font-size: 27px;
+    }
+
+    .historia-final h2 {
+        font-size: 24px;
+    }
+}

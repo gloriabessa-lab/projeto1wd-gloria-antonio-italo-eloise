@@ -1,0 +1,578 @@
+
+/* =================================
+   DESTINOS DOCES - PÁGINA GALERIA
+================================= */
+
+
+/* =================================
+   1. CORES E FONTES
+================================= */
+
+:root {
+    --cor-rosaclaro: #FFE6F0;
+    --cor-rosachoque: #FFB8D2;
+    --cor-vinho: #4C2334;
+    --cor-vermelha2: #AA1424;
+    --cor-vermelha: #C11B2C;
+    --cor-branca: #FFFFFF;
+
+    --fonte-titulo: 'Alike', serif;
+    --fonte-texto: 'Open Sans', sans-serif;
+}
+
+
+/* =================================
+   2. CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    background-color: var(--cor-rosaclaro);
+    color: var(--cor-vinho);
+    min-height: 100vh;
+}
+
+
+/* =================================
+   3. CABEÇALHO
+================================= */
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 76px;
+    padding: 8px 5%;
+    background-color: var(--cor-vinho);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#logo {
+    display: block;
+    width: auto;
+    height: 55px;
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cor-rosaclaro);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--cor-rosachoque);
+}
+
+.navbar a img {
+    transition: transform 0.3s ease;
+}
+
+.navbar a:hover img {
+    transform: scale(1.12);
+}
+
+.icone-sacola {
+    width: auto;
+    height: 23px;
+}
+
+#icone-estrela {
+    width: auto;
+    height: 24px;
+}
+
+.so-celular {
+    display: flex;
+}
+
+.so-pc {
+    display: none;
+}
+
+
+/* =================================
+   4. SEÇÃO GALERIA
+================================= */
+
+.secao-galeria {
+    width: 100%;
+    padding: 45px 5%;
+    background-color: var(--cor-rosaclaro);
+}
+
+.galeria-container {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.titulo-galeria {
+    font-family: var(--fonte-titulo);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--cor-vinho);
+    margin-bottom: 30px;
+}
+
+.titulo-categoria {
+    font-family: var(--fonte-texto);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--cor-vinho);
+    margin: 35px 0 18px;
+}
+
+
+/* =================================
+   5. GRADE DE FOTOGRAFIAS
+================================= */
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.item-galeria {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    padding: 0;
+    border: 2px solid rgba(76, 35, 52, 0.12);
+    border-radius: 18px;
+    background-color: var(--cor-branca);
+    overflow: hidden;
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.item-galeria img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+    transition: transform 0.4s ease;
+}
+
+.item-galeria:hover {
+    transform: translateY(-5px);
+    border-color: var(--cor-rosachoque);
+    box-shadow: 0 8px 20px rgba(76, 35, 52, 0.13);
+}
+
+.item-galeria:hover img {
+    transform: scale(1.06);
+}
+
+.item-galeria:focus-visible,
+.fechar-modal:focus-visible,
+.navegar-modal:focus-visible {
+    outline: 3px solid var(--cor-vermelha);
+    outline-offset: 4px;
+}
+
+
+/* =================================
+   6. MODAL DA GALERIA
+================================= */
+
+.modal-galeria {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(30, 10, 20, 0.94);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-galeria.ativo {
+    display: flex;
+}
+
+.modal-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 85%;
+    max-width: 850px;
+    min-width: 0;
+}
+
+/* TODAS AS FOTOS AMPLIADAS NO MESMO FORMATO */
+
+.imagem-modal-container {
+    position: relative;
+    width: min(550px, 100%);
+    aspect-ratio: 4 / 3;
+    height: auto;
+    max-height: 70vh;
+    overflow: hidden;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+#imagemAmpliada {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border: none;
+    border-radius: inherit;
+}
+
+/* LEGENDA */
+
+.modal-conteudo p {
+    color: var(--cor-branca);
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 16px;
+}
+
+/* BOTÃO FECHAR */
+
+.fechar-modal {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: none;
+    border: none;
+    color: var(--cor-branca);
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* SETAS */
+
+.navegar-modal {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    background-color: rgba(255, 255, 255, 0.16);
+    color: var(--cor-branca);
+    border: none;
+    border-radius: 50%;
+    font-size: 21px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.navegar-modal:hover {
+    background-color: var(--cor-vermelha);
+}
+
+.anterior {
+    left: 25px;
+}
+
+.proxima {
+    right: 25px;
+}
+
+
+/* =================================
+   7. RODAPÉ
+================================= */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 55px;
+    padding: 10px 15px;
+    background-color: var(--cor-vinho);
+    color: var(--cor-rosachoque);
+    font-family: var(--fonte-texto);
+    font-size: 0.8rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-weight: 600;
+}
+
+
+/* =================================
+   8. CELULAR
+================================= */
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        min-height: 58px;
+        padding: 5px 15px;
+    }
+
+    #logo {
+        height: 43px;
+    }
+
+    .so-celular {
+        display: flex;
+    }
+
+    .so-pc {
+        display: none;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .icone-sacola {
+        height: 21px;
+    }
+
+    #icone-estrela {
+        height: 22px;
+    }
+
+    .secao-galeria {
+        padding: 28px 15px;
+    }
+
+    .titulo-galeria {
+        font-size: 1.4rem;
+        margin-bottom: 22px;
+    }
+
+    .titulo-categoria {
+        font-size: 1.05rem;
+        margin: 25px 0 15px;
+    }
+
+    .galeria-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .item-galeria {
+        border-radius: 15px;
+    }
+
+    .modal-galeria {
+        padding: 12px;
+    }
+
+    .modal-conteudo {
+        width: 92%;
+    }
+
+    .imagem-modal-container {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        height: auto;
+        max-height: 65vh;
+        border-radius: 15px;
+    }
+
+    .navegar-modal {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+
+    .anterior {
+        left: 5px;
+    }
+
+    .proxima {
+        right: 5px;
+    }
+
+    .fechar-modal {
+        right: 15px;
+        top: 8px;
+        font-size: 35px;
+    }
+
+    footer {
+        min-height: 48px;
+        font-size: 0.68rem;
+    }
+}
+
+
+/* =================================
+   9. TABLET
+================================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .cabecalho {
+        min-height: 65px;
+        padding: 5px 25px;
+    }
+
+    .so-celular {
+        display: none;
+    }
+
+    .so-pc {
+        display: block;
+    }
+
+    #logo {
+        height: 48px;
+    }
+
+    .navbar ul {
+        gap: 0;
+    }
+
+    .navbar li.so-pc + li.so-pc {
+        border-left: 1px solid var(--cor-rosachoque);
+        padding-left: 12px;
+        margin-left: 12px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+    }
+
+    .secao-galeria {
+        padding: 35px 25px;
+    }
+
+    .galeria-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .imagem-modal-container {
+        width: min(450px, 100%);
+        aspect-ratio: 4 / 3;
+        height: auto;
+    }
+
+    footer {
+        min-height: 50px;
+        font-size: 0.75rem;
+    }
+}
+
+
+/* =================================
+   10. NOTEBOOK E TELAS GRANDES
+================================= */
+
+@media (min-width: 901px) {
+
+    .cabecalho {
+        min-height: 76px;
+        padding: 5px 5%;
+    }
+
+    .so-celular {
+        display: none;
+    }
+
+    .so-pc {
+        display: block;
+    }
+
+    #logo {
+        height: 55px;
+    }
+
+    .navbar ul {
+        gap: 0;
+    }
+
+    .navbar li.so-pc + li.so-pc {
+        border-left: 1px solid var(--cor-rosachoque);
+        padding-left: 18px;
+        margin-left: 18px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+    .secao-galeria {
+        padding: 45px 50px;
+    }
+
+    .galeria-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    footer {
+        min-height: 55px;
+        font-size: 0.85rem;
+    }
+}
+
+
+/* =================================
+   11. TELAS MUITO PEQUENAS
+================================= */
+
+@media (max-width: 360px) {
+
+    .cabecalho {
+        padding: 5px 10px;
+    }
+
+    #logo {
+        height: 38px;
+    }
+
+    .navbar ul {
+        gap: 10px;
+    }
+}
