@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinos Doces - Doces Tradicionais</title>
+    
+    <link rel="stylesheet" href="css/trad.css">
+</head>
+
+<body>
+
+    <div class="container" id="inicio">
+     <header class="cabecalho">
+        <a  href="index.html" aria-label="Destinos Doces - início">
+            <img id="logo" src="imagens/logo_doces.svg" alt="Destinos Doces" width="120" height="62"/>
+        </a>
+        <nav class="navbar">
+            <ul>
+                <!-- aparece apenas no celular -->
+                <li class="so-celular">
+                    <a href="encomenda.html" aria-label="Ir para encomenda" >
+                    <img class="icone-sacola" src="imagens/shopping_bag.svg" alt="Fazer encomenda"> 
+                    </a>
+                </li>
+                <li class="so-celular">
+                    <a href="avaliacoes.html" aria-label="Ver avaliações" >
+                        <img id="icone-estrela" src="imagens/estrela.svg" alt="Ver avaliações">
+                    </a>
+                </li>
+                <!-- aparece apenas no tablet e computador -->
+                <li class="so-pc"><a href="index.html">Início</a></li>
+                <li class="so-pc"><a href="cardapio.html">Explorar Cardápio</a></li>
+                <li class="so-pc"><a href="encomenda.html" >Montar Pedido</a></li>
+                <li class="so-pc"><a href="avaliacoes.html" >Avaliação</a></li>
+                <li class="so-pc"><a href="estrang.html" >Estrangeiros</a></li>
+                <li class="so-pc"><a href="nossahistoria.html" >Nossa História</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+        <main>
+
+            <!-- Apresentação -->
+            <section class="destaque">
+
+                <div class="imagens-destaque">
+                    <img src="imagens/bolocenoura.jpeg"
+                        alt="Bolo de cenoura com cobertura de chocolate">
+
+                    <img src="imagens/brownie.jpeg"
+                        alt="Brownies de chocolate">
+
+                    <img src="imagens/bolodecorado.jpg"
+                        alt="Bolo decorado com cobertura branca e frutas">
+                </div>
+
+                <div class="texto-destaque">
+                    <h1>Sabores que levam<br>você mais longe.</h1>
+
+                    <p>
+                        Doces feitos com delicadeza, sabor e carinho.
+                        Cada detalhe é pensado para transformar
+                        momentos simples em experiências especiais
+                        e deixar um gostinho de quero mais.
+                    </p>
+
+                    <a href="#catalogo" class="botao">
+                        Catálogo de Doces
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- Produtos tradicionais -->
+            <section class="produtos" id="catalogo">
+
+                <h2>Tradicionais</h2>
+
+                <div class="grade-produtos">
+
+                    <article class="card">
+                        <span class="preco">R$ 3/un</span>
+
+                        <img src="imagens/brigadeiro_de_colher.jpg"
+                            alt="Brigadeiros de colher com chocolate e granulado">
+
+                        <h3>Brigadeiro de Colher</h3>
+
+                        <p>
+                            Massa cremosa de chocolate meio amargo ao leite condensado artesanal, finalizado com granulado de chocolate nobre. 
+                        </p>
+
+                        <a href="encomenda.html" class="botao" >
+                            Encomendar agora
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <span class="preco">R$ 3.50/un</span>
+
+                        <img src="imagens/cajuzinho.jpg"
+                            alt="Cajuzinhos com amendoim">
+
+                        <h3>Cajuzinho Artesanal</h3>
+
+                        <p>
+                            Clássico de amendoim torrado moído na hora com chocolate, passado no açúcar cristal e finalizado com amendoim inteiro.
+                        </p>
+
+                        <a href="encomenda.html" class="botao" >
+                            Encomendar agora
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <span class="preco">R$ 3.50/un</span>
+
+                        <img src="imagens/beijinhoqueimado.jpeg"
+                            alt="Beijinho com coco queimado">
+
+                        <h3>Beijinho de Coco Queimado</h3>
+
+                        <p>
+                            Doce macio de coco fresco ralado com toque suave de baunilha e cobertura de coco dourado.
+                        </p>
+
+                        <a href="encomenda.html" class="botao" >
+                            Encomendar agora
+                        </a>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Produtos mais vendidos -->
+            <section class="produtos">
+
+                <h2>Mais Vendidos</h2>
+
+                <div class="grade-produtos">
+
+                    <article class="card">
+                        <span class="preco">R$ 4/un</span>
+
+                        <img src="imagens/casadinho.jpeg"
+                            alt="Brigadeiro Casadinho">
+
+                        <h3>Casadinho Afetivo</h3>
+
+                        <p>
+                            A união equilibrada entre o brigadeiro tradicional escuro e o brigadeiro branco cremoso.
+                        </p>
+
+                        <a href="encomenda.html" class="botao" >
+                            Encomendar agora
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <span class="preco">R$ 4.50/un</span>
+
+                        <img src="imagens/quindim.jpeg"
+                            alt="Quindim">
+
+                        <h3>Quindim Brilhante</h3>
+
+                        <p>
+                            Receita tradicional de gemas peneiradas, coco fresco e manteiga, com casquinha dourada e interior macio. 
+                        </p>
+
+                        <a href="encomenda.html" class="botao" >
+                            Encomendar agora
+                        </a>
+                    </article>
+                </div>
+
+            </section>
+
+            <!-- Tabela de preços -->
+            <section class="encomendas" id="encomendas">
+
+                <h2>Preços</h2>
+
+                <div class="conteudo-encomendas">
+
+                    <div class="tabela-container">
+
+                        <table>
+                            <caption>Tabela de preços dos doces</caption>
+
+                            <thead>
+                                <tr>
+                                    <th scope="col">Doce</th>
+                                    <th scope="col">Preço</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Brigadeiro de Colher (unidade)</th>
+                                    <td>R$ 3.00</td>
+                                </tr>
+
+                                <tr>
+                                    <th scope="row">Cajuzinho(unidade)</th>
+                                    <td>R$ 3.50</td>
+                                </tr>
+
+                                <tr>
+                                    <th scope="row">Beijinho com Coco Queimado (unidade)</th>
+                                    <td>R$ 3.50</td>
+                                </tr>
+
+                                <tr>
+                                    <th scope="row">Casadinho Afetivo (unidade)</th>
+                                    <td>R$ 4.00</td>
+                                </tr>
+
+                                <tr>
+                                    <th scope="row">Quindim Brilhante (unidade)</th>
+                                    <td>R$ 4.50</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+                    </div> 
+
+                </div> 
+
+            </section>
+
+        </main>
+
+        <!-- Rodapé -->
+        <footer>
+        <p>Instagram @Destinosdoces</p>
+        <p>Destinos Doces • © 2026 • Natal - RN</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
