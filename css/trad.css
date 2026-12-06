@@ -1,0 +1,352 @@
+
+:root {
+    --rosa-fundo: #FCE8F0;
+    --rosa: #F7B6CE;
+    --vinho: #4B2032;
+    --branco: #FFFFFF;
+    --texto: #492333;
+    --fonte: Georgia, serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte);
+    color: var(--texto);
+}
+
+.container {
+    max-width: auto;
+    padding: 20px;
+    background: var(--rosa-fundo);
+    border-radius: 25px;
+}
+
+/* Menu */
+.navbar {
+    background: var(--rosa);
+    padding: 15px 30px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: var(--vinho);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    font-size: 35px;
+    margin-right: 10px;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu a {
+    color: var(--vinho);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Destaque */
+.destaque {
+    margin-top: 35px;
+    padding: 25px;
+    background: var(--rosa);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.imagens-destaque {
+    width: 50%;
+    height: 250px;
+    position: relative;
+}
+
+.imagens-destaque img {
+    width: 43%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 20px;
+    position: absolute;
+}
+
+.imagens-destaque img:nth-child(1) {
+    top: 0;
+    left: 0;
+}
+
+.imagens-destaque img:nth-child(2) {
+    top: 0;
+    right: 0;
+}
+
+.imagens-destaque img:nth-child(3) {
+    bottom: 0;
+    left: 25%;
+}
+
+.texto-destaque {
+    width: 50%;
+    text-align: center;
+}
+
+.texto-destaque h1 {
+    font-size: 34px;
+    font-style: italic;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.texto-destaque p {
+    font-weight: bold;
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+
+/* Botões */
+.botao {
+    display: inline-block;
+    background: var(--vinho);
+    color: var(--branco);
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    text-align: center;
+    font-family: var(--fonte);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.botao:hover {
+    opacity: 0.85;
+}
+
+/* Produtos */
+.produtos {
+    margin-top: 25px;
+}
+
+.produtos h2,
+.encomendas h2 {
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.card {
+    background: var(--rosa);
+    padding: 15px;
+    border-radius: 25px;
+    text-align: center;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin: 12px 0 6px;
+}
+
+.card p {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.card .botao {
+    display: block;
+    margin: auto;
+    width: 95%;
+}
+
+.preco {
+    position: absolute;
+    top: 0;
+    right: -8px;
+    background: var(--vinho);
+    color: var(--branco);
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+/* Encomendas */
+.encomendas {
+    margin: 35px 0;
+}
+
+.conteudo-encomendas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.tabela-container,
+.formulario {
+    background: var(--rosa);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+th, td {
+    padding: 12px 8px;
+    border-bottom: 1px solid var(--vinho);
+}
+
+thead {
+    background: var(--vinho);
+    color: var(--branco);
+}
+
+/* Formulário */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulario h3 {
+    text-align: center;
+    font-size: 22px;
+}
+
+.formulario label {
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario select {
+    padding: 11px;
+    border: 1px solid var(--vinho);
+    border-radius: 10px;
+    font-family: var(--fonte);
+}
+
+.formulario .botao {
+    border: none;
+}
+
+/* Rodapé */
+footer {
+    background: var(--vinho);
+    color: var(--branco);
+    padding: 35px 25px;
+    border-radius: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.4fr;
+    gap: 25px;
+}
+
+.logo-rodape {
+    text-align: center;
+    font-size: 27px;
+    font-weight: bold;
+    border-right: 1px solid var(--branco);
+}
+
+.logo-rodape span {
+    font-size: 50px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.links-rodape {
+    border-right: 1px solid var(--branco);
+}
+
+.links-rodape ul {
+    list-style: none;
+}
+
+.links-rodape a {
+    color: var(--branco);
+    text-decoration: none;
+    line-height: 1.5;
+}
+
+.contatos dl {
+    line-height: 1.5;
+}
+
+/* Telas menores */
+@media (max-width: 750px) {
+    .destaque {
+        flex-direction: column;
+    }
+
+    .imagens-destaque,
+    .texto-destaque {
+        width: 100%;
+    }
+
+    .grade-produtos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .conteudo-encomendas,
+    footer {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-rodape,
+    .links-rodape {
+        border-right: none;
+        border-bottom: 1px solid var(--branco);
+        padding-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .grade-produtos {
+        grid-template-columns: 1fr;
+    }
+}
