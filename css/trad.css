@@ -1,13 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Alike&family=Open+Sans:wght@400;600;700&display=swap');
 
 :root {
-    --rosa-fundo: #FCE8F0;
-    --rosa: #F7B6CE;
-    --vinho: #4B2032;
-    --branco: #FFFFFF;
-    --texto: #492333;
-    --fonte: Georgia, serif;
+    /* CORES */
+    --cor-rosaclaro: #FFE6F0;
+    --cor-rosachoque: #FFB8D2;
+    --cor-vinho: #4C2334;
+    --cor-vermelha2: #AA1424;
+    --cor-vermelha: #C11B2C;
+    --cor-branca: #ffffff;
+
+    /* FONTES */
+    --fonte-titulo: 'Alike', serif;
+    --fonte-texto: 'Open Sans', sans-serif;
+    --fonte-form: 'Open Sans', sans-serif;
 }
 
+/* Configurações gerais */
 * {
     margin: 0;
     padding: 0;
@@ -15,58 +23,58 @@
 }
 
 body {
-    font-family: var(--fonte);
-    color: var(--texto);
+    background: var(--cor-branca);
+    color: var(--cor-vinho);
+    font-family: var(--fonte-texto);
 }
 
 .container {
-    max-width: auto;
-    padding: 20px;
-    background: var(--rosa-fundo);
-    border-radius: 25px;
+    margin: 0;
+    padding: 25px 30px;
+    background: var(--cor-rosaclaro);
+    min-height: 100vh;
 }
 
 /* Menu */
+
+/* Menu */
 .navbar {
-    background: var(--rosa);
-    padding: 15px 30px;
+    background: var(--cor-rosachoque);
+    padding: 10px 30px;
     border-radius: 15px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    min-height: 85px;
+    gap: 20px;
 }
 
-.logo {
-    display: flex;
-    align-items: center;
-    color: var(--vinho);
-    text-decoration: none;
-    font-size: 22px;
-    font-weight: bold;
-}
-
-.logo-icon {
-    font-size: 35px;
-    margin-right: 10px;
+.logo img {
+    width: 230px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
 }
 
 .menu {
     display: flex;
+    align-items: center;
     gap: 30px;
     list-style: none;
 }
 
 .menu a {
-    color: var(--vinho);
+    color: var(--cor-vinho);
     text-decoration: none;
-    font-weight: bold;
+    font-family: var(--fonte-titulo);
+    white-space: nowrap;
 }
 
 /* Destaque */
 .destaque {
     margin-top: 35px;
     padding: 25px;
-    background: var(--rosa);
+    background: var(--cor-rosachoque);
     border-radius: 25px;
     display: flex;
     align-items: center;
@@ -108,6 +116,7 @@ body {
 }
 
 .texto-destaque h1 {
+    font-family: var(--fonte-titulo);
     font-size: 34px;
     font-style: italic;
     font-weight: normal;
@@ -115,7 +124,7 @@ body {
 }
 
 .texto-destaque p {
-    font-weight: bold;
+    font-weight: 600;
     margin-bottom: 18px;
     line-height: 1.4;
 }
@@ -123,19 +132,19 @@ body {
 /* Botões */
 .botao {
     display: inline-block;
-    background: var(--vinho);
-    color: var(--branco);
+    background: var(--cor-vinho);
+    color: var(--cor-branca);
     padding: 12px 25px;
     border-radius: 30px;
     text-decoration: none;
     text-align: center;
-    font-family: var(--fonte);
-    font-size: 16px;
+    font-family: var(--fonte-titulo);
     cursor: pointer;
+    border: none;
 }
 
 .botao:hover {
-    opacity: 0.85;
+    background: var(--cor-vermelha2);
 }
 
 /* Produtos */
@@ -146,6 +155,7 @@ body {
 .produtos h2,
 .encomendas h2 {
     margin-bottom: 10px;
+    font-family: var(--fonte-titulo);
     font-size: 25px;
 }
 
@@ -156,7 +166,7 @@ body {
 }
 
 .card {
-    background: var(--rosa);
+    background: var(--cor-rosachoque);
     padding: 15px;
     border-radius: 25px;
     text-align: center;
@@ -171,14 +181,15 @@ body {
 }
 
 .card h3 {
+    font-family: var(--fonte-titulo);
     font-size: 22px;
     margin: 12px 0 6px;
 }
 
 .card p {
-    font-size: 15px;
-    font-weight: bold;
-    line-height: 1.3;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
     margin-bottom: 15px;
 }
 
@@ -192,10 +203,11 @@ body {
     position: absolute;
     top: 0;
     right: -8px;
-    background: var(--vinho);
-    color: var(--branco);
+    background: var(--cor-vinho);
+    color: var(--cor-branca);
     padding: 5px 12px;
     border-radius: 20px;
+    font-family: var(--fonte-titulo);
 }
 
 /* Encomendas */
@@ -211,7 +223,7 @@ body {
 
 .tabela-container,
 .formulario {
-    background: var(--rosa);
+    background: var(--cor-rosachoque);
     padding: 20px;
     border-radius: 20px;
 }
@@ -223,19 +235,19 @@ table {
 }
 
 caption {
+    font-family: var(--fonte-titulo);
     font-size: 20px;
-    font-weight: bold;
     margin-bottom: 15px;
 }
 
 th, td {
     padding: 12px 8px;
-    border-bottom: 1px solid var(--vinho);
+    border-bottom: 1px solid var(--cor-vinho);
 }
 
 thead {
-    background: var(--vinho);
-    color: var(--branco);
+    background: var(--cor-vinho);
+    color: var(--cor-branca);
 }
 
 /* Formulário */
@@ -243,33 +255,35 @@ thead {
     display: flex;
     flex-direction: column;
     gap: 10px;
+    font-family: var(--fonte-form);
 }
 
 .formulario h3 {
     text-align: center;
+    font-family: var(--fonte-titulo);
     font-size: 22px;
 }
 
 .formulario label {
-    font-weight: bold;
+    font-weight: 600;
 }
 
 .formulario input,
 .formulario select {
     padding: 11px;
-    border: 1px solid var(--vinho);
+    border: 1px solid var(--cor-vinho);
     border-radius: 10px;
-    font-family: var(--fonte);
+    font-family: var(--fonte-form);
 }
 
 .formulario .botao {
-    border: none;
+    margin-top: 10px;
 }
 
 /* Rodapé */
 footer {
-    background: var(--vinho);
-    color: var(--branco);
+    background: var(--cor-vinho);
+    color: var(--cor-branca);
     padding: 35px 25px;
     border-radius: 25px;
     display: grid;
@@ -279,9 +293,9 @@ footer {
 
 .logo-rodape {
     text-align: center;
+    font-family: var(--fonte-titulo);
     font-size: 27px;
-    font-weight: bold;
-    border-right: 1px solid var(--branco);
+    border-right: 1px solid var(--cor-branca);
 }
 
 .logo-rodape span {
@@ -290,11 +304,12 @@ footer {
 
 footer h2 {
     margin-bottom: 15px;
+    font-family: var(--fonte-titulo);
     font-size: 23px;
 }
 
 .links-rodape {
-    border-right: 1px solid var(--branco);
+    border-right: 1px solid var(--cor-branca);
 }
 
 .links-rodape ul {
@@ -302,7 +317,7 @@ footer h2 {
 }
 
 .links-rodape a {
-    color: var(--branco);
+    color: var(--cor-branca);
     text-decoration: none;
     line-height: 1.5;
 }
@@ -311,7 +326,7 @@ footer h2 {
     line-height: 1.5;
 }
 
-/* Telas menores */
+/* Responsividade */
 @media (max-width: 750px) {
     .destaque {
         flex-direction: column;
@@ -335,7 +350,7 @@ footer h2 {
     .logo-rodape,
     .links-rodape {
         border-right: none;
-        border-bottom: 1px solid var(--branco);
+        border-bottom: 1px solid var(--cor-branca);
         padding-bottom: 15px;
     }
 }
