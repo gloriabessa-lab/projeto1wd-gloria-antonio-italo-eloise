@@ -344,7 +344,7 @@ a {
 }
 .cabecalho{
     display: flex;
-    background-color: var(--cor-vinho);
+    background-color: #5e001f;
     justify-content: space-between;
     align-items: center;
     height: 34px;
@@ -405,19 +405,19 @@ a {
         gap: 0;
     }
     .navbar li.so-pc + li.so-pc{
-        border-left: 1px solid var(--cor-rosachoque);
+        border-left: 1px solid #fb1d6e;
         padding-left: 10px;
         margin-left: 10px;
     }
     .navbar a{
-        color: var(--cor-rosaclaro);
+        color: #ff93be;
         text-decoration: none;
         font-size: 11px;
         font-weight: 600;
         transition: 0.2s;
     }
     .navbar a:hover{
-        color: var(--cor-rosachoque);
+        color: #fb1d6e;
     }
 }
 /* responsividade NOT/COMPUTADOR */
@@ -443,8 +443,8 @@ footer{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-color: var(--cor-vinho);
-    color: var(--cor-rosachoque);
+    background-color: #4C2334;
+    color: #fb1d6e;
     font-family: var(--fonte-texto);
     text-align: center;
     height: 34px;
