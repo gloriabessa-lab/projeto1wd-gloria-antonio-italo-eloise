@@ -3,37 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Encomenda • Destinos Doces</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alike&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Montar Pedido - Destinos Doces</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alike&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
-   <header class="cabecalho">
+     <header class="cabecalho">
         <a  href="index.html" aria-label="Destinos Doces - início">
             <img id="logo" src="imagens/logo_doces.svg" alt="Destinos Doces" width="120" height="62"/>
         </a>
-        
         <nav class="navbar">
             <ul>
-                <!-- para tablet e not -->
-                 <li class="so-pc">
-                    <a href="encomenda.html" aria-label="Abrir página de encomenda">
-                    <img class="icone-sacola" src="imagens/Shopping bag.svg" alt="Sacola"> 
+                <!-- aparece apenas no celular -->
+                <li class="so-celular">
+                    <a href="#encomenda" aria-label="Ir para encomenda">
+                    <img class="icone-sacola" src="imagens/shopping_bag.svg" alt="Fazer encomenda"> 
                     </a>
                 </li>
-
-                <li>
-                    <a href="imagens/estrela.svg">
-                    <img id="icone-estrela" src="imagens/estrela.svg" alt="Estrela rosa"> 
+                <li class="so-celular">
+                    <a href="avaliacoes.html" aria-label="Ver avaliações">
+                        <img id="icone-estrela" src="imagens/estrela.svg" alt=Ver avaliações>
                     </a>
                 </li>
+                <!-- aparece apenas no tablet e computador -->
+                <li class="so-pc"><a href="index.html">Início</a></li>
+                <li class="so-pc"><a href="cardapio.html">Explorar Cardápio</a></li>
+                <li class="so-pc"><a href="encomenda.html">Montar Pedido</a></li>
+                <li class="so-pc"><a href="avaliacoes.html">Avaliação</a></li>
+                <li class="so-pc"><a href="historia.html">Nossa História</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <section id="encomenda"  class="encomenda">
+         <!-- inicio do form encomenda -->
+            <section id="encomenda"  class="encomenda">
                 <div class="cabecalho-encomenda">
                     <h2>Faça a sua encomenda</h2>
                     <p class="subtitulo-encomenda">Preencha o formulário e entraremos em contato em até 2 horas para confirmar o seu pedido.</p>
@@ -163,27 +168,21 @@
                         </div>
                         <div class="campo">
                             <label for="entrega">Forma de entrega</label>
-                            <select id="entrega" name="entrega" required>
-                                <option value="">Escolha a forma de entrega</option>
-                                <option value="retirada">Retirar no local</option>
-                                <option value="delivery">Entrega (Delivery)</option>
-                            </select>
+                            <div class="caixa-select">
+                                <select id="entrega" name="entrega" required>
+                                    <option value="">Escolha a forma de entrega</option>
+                                    <option value="retirada">Retirar no local</option>
+                                    <option value="delivery">Entrega (Delivery)</option>
+                                </select>
                         </div>
                     </fieldset>
                     <div class="grupo-botoes">
-                        <button type="submit" class="btn-enviar">Encomenda</button>
+                        <button type="submit" class="btn-enviar">Encomendar</button>
                         <button type="reset" class="btn-apagar">Limpar</button>
                     </div>
                 </form>
             </section>  
            <!-- fim do form encomenda -->
-            <section class="localizacao">
-                <img src="imagens/estabelecimento oficial 1.svg" alt="Fachada da confeitaria Destinos Doces">
-                <p>Destinos Doces - Unidade Ponta Negra</p>
-                <p>Rua Doutor Manoel Augusto Bezerra, 550 - Loja 03</p>
-                <p>Ponta Negra - Natal/RN</p>
-                <p>CEP: 59090-080</p>
-            </section>
     </main>
     <footer>
         <p>Instagram @Destinosdoces</p>

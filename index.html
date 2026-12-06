@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Destinos Doces</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Alike&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alike&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
@@ -17,24 +17,24 @@
         
         <nav class="navbar">
             <ul>
-                <!-- para o celular -->
+                <!-- aparece apenas no celular -->
                 <li class="so-celular">
                     <a href="#encomenda" aria-label="Ir para encomenda">
-                    <img class="icone-sacola" src="imagens/Shopping bag.svg" alt="Sacola"> 
+                    <img class="icone-sacola" src="imagens/shopping_bag.svg" alt="Fazer encomenda"> 
                     </a>
                 </li>
-                <!-- para tablet e not -->
-                 <li class="so-pc">
-                    <a href="encomenda.html" aria-label="Abrir página de encomenda">
-                    <img class="icone-sacola" src="imagens/Shopping bag.svg" alt="Sacola"> 
+                <li class="so-celular">
+                    <a href="avaliacoes.html" aria-label="Ver avaliações">
+                        <img id="icone-estrela" src="imagens/estrela.svg" alt=Ver avaliações>
                     </a>
                 </li>
+                <!-- aparece apenas no tablet e computador -->
+                <li class="so-pc"><a href="index.html">Início</a></li>
+                <li class="so-pc"><a href="cardapio.html">Explorar Cardápio</a></li>
+                <li class="so-pc"><a href="encomenda.html">Montar Pedido</a></li>
+                <li class="so-pc"><a href="avaliacoes.html">Avaliação</a></li>
+                <li class="so-pc"><a href="historia.html">Nossa História</a></li>
 
-                <li>
-                    <a href="imagens/estrela.svg">
-                    <img id="icone-estrela" src="imagens/estrela.svg" alt="Estrela rosa"> 
-                    </a>
-                </li>
             </ul>
         </nav>
     </header>
@@ -42,20 +42,20 @@
         <section class="secao-topo">
             <div class="inicio-site">
                 <div class="bloco-texto-inicio">
-                    <h1>Um destino, <br> mil sabores.</h1>
+                    <h1>Um destino, <br class="so-celular"> mil sabores.</h1>
                     <h2>Onde o mundo se encontra em forma de doce</h2>
                     <p>Tradição e inovação celebram a diversidade de culturas com sofisticação
                     e acolhimento em cada mordida.</p>
                 </div>
             </div>
 
-            <div class="botoes-inicio">
-                <a href="#" id="cardapio"> Explorar Cardápio</a>
-                <a href="#" id="historia"> Nossa História</a>
+            <div class="botoes-inicio so-celular">
+                <a href="cardapio.html" id="cardapio"> Explorar Cardápio</a>
+                <a href="historia.html" id="historia"> Nossa História</a>
             </div>
             
              <div class="imagem-inicial">
-                <img src="imagens/doce_inicial.png" alt="Foto de brigadeiros coloridos" width="310" height="340">
+                <img src="imagens/doces.png" alt="Brigadeiros gourmet coloridos com diferentes confeitos dispostos como destaque principal da confeitaria" width="310" height="340">
             </div>
         </section>
         <section class="secao-produtos">
@@ -67,60 +67,65 @@
             </div>
             <div class="card-produto">
                 <div>
-                    <img src="imagens/macaron.jpg" alt="macaron">
-                     <h3>Bombom</h3>
-                    <p>4 unidades seila oq</p>
-                    <p>R$ 7,00</p>
+                    <img src="imagens/brigadeiro_de_colher.jpg" alt="Brigadeiro cremoso meio amargo servido na colher e coberto com granulado de chocolate nobre">
+                     <h3>Brigadeiro Clássico de Colher</h3>
+                    <p> Massa cremosa de chocolate meio amargo ao leite condensado artesanal, 
+                    finalizado com granulado de chocolate nobre. </p>
+                    <p> R$ 3,00 (unidade)</p>
                 </div>
                  <div>
-                    <img src="imagens/macaron.jpg" alt="macaron">
-                     <h3>Bombom</h3>
-                    <p>4 unidades seila oq</p>
-                    <p>R$ 7,00</p>
+                    <img src="imagens/ninho_trufado_com_nutella.png" alt="Brigadeiro de leite Ninho recheado e decorado no topo com uma pitanga cremosa de Nutella">
+                     <h3>Ninho Trufado com Nutella </h3>
+                    <p>Massa aveludada de leite Ninho recheada com creme original de avelã e 
+                    finalizada com pitanga de Nutella. </p>
+                    <p>R$ 5,50 (unidade) </p>
                 </div>
                  <div>
-                    <img src="imagens/macaron.jpg" alt="macaron">
-                     <h3>Bombom</h3>
-                    <p>4 unidades seila oq</p>
-                    <p>R$ 7,00</p>
+                    <img src="imagens/essfera_de_pistache_siciliano.jpg" alt="Doce redondo de brigadeiro verde de pistache coberto com pedaços crocantes de pistache triturado">
+                     <h3>Esfera de Pistache Siciliano</h3>
+                    <p>Brigadeiro cremoso de pasta pura de pistache torrado, coberto com 
+                    crocante de pistache granulados. </p>
+                    <p>R$ 7,00 (unidade)</p>
                 </div>
                 <div class="so-pc">
-                    <img src="imagens/macaron.jpg" alt="macaron">
-                     <h3>Bombom</h3>
-                    <p>4 unidades seila oq</p>
-                    <p>R$ 7,00</p>
+                    <img src="imagens/macaron_frances.jpg" alt="Macarons franceses delicados com casquinha lisa e recheio cremoso de ganache">
+                     <h3>Macaron Francês</h3>
+                    <p>Merengue delicado de farinha de amêndoas com casquinha crocante, 
+                    interior macio e recheio de ganache de frutas vermelhas ou baunilha.</p>
+                    <p>R$ 7,50 (unidade)</p>
                 </div>
                 <div class="so-pc">
-                    <img src="imagens/macaron.jpg" alt="macaron">
-                     <h3>Bombom</h3>
-                    <p>4 unidades seila oq</p>
-                    <p>R$ 7,00</p>
+                    <img src="imagens/alfajor_porteño.png" alt="Alfajor argentino banhado em chocolate meio amargo com camada generosa de doce de leite no recheio">
+                     <h3>Alfajor Porteño</h3>
+                    <p>Dois biscoitos amanteigados que derretem na boca, recheados com doce 
+                    de leite argentino cremoso e banhados em chocolate meio amargo. </p>
+                    <p> R$ 8,00 (unidade)</p>
                 </div>
             </div>
         </section>    
             <section class="secao-cardapio">
                     <h2>Cardápio por Categoria</h2>
                 <div>
-                    <img src="imagens/macaron.jpg" alt="doces">
-                    <a href="Dooces estrangeiros">Doces Tradicionais</a>
+                    <img src="imagens/quindim.jpg" alt="">
+                    <a href="trad.html">Doces Tradicionais</a>
                 </div>
                 <div>
-                    <img src="imagens/macaron.jpg" alt="doces">
-                    <a href="Dooces estrangeiros">Doces Estrangeiros</a>
+                    <img src="imagens/macaron.jpg" alt="">
+                    <a href="estrangeiros.html">Doces Estrangeiros</a>
                 </div>
                 <div>
-                    <img src="imagens/macaron.jpg" alt="doces">
-                    <a href="Dooces estrangeiros">Doces Premium</a>
+                    <img src="imagens/brigadeiro_belga_cellebaut.jpg" alt="">
+                    <a href="premiuns.html">Doces Premium</a>
                 </div>
             </section>
             <section class="galeria">
                 <h2>Galeria</h2>
                 <div class="grade-galeria">
-                    <img src="imagens/macaron.jpg" alt="doce">
-                    <img src="imagens/macaron.jpg" alt="doce">
-                    <img src="imagens/macaron.jpg" alt="doce">
-                    <img src="imagens/macaron.jpg" alt="doce">
-                    <img src="imagens/macaron.jpg" alt="doce">
+                    <img src="imagens/mochi.jpg" alt="Mochi japonês macio de massa de arroz recheado com creme doce">
+                    <img src="imagens/camafeu.jpg" alt="Camafeu de nozes banhado em fondant branco e decorado com uma metade de noz no topo">
+                    <img src="imagens/cajuzinho.jpg" alt="Cajuzinho tradicional de amendoim modelado em formato de caju e finalizado com uma castanha na ponta">
+                    <img src="imagens/cannoli_siciliano.jpg" alt="Cannoli siciliano de massa crocante frita recheado com creme doce de ricota e gotas de chocolate">
+                    <img src="imagens/pastel_de_belem.jpg" alt="Pastel de Belém português de massa folhada crocante com recheio cremoso de creme de ovos dourado">
 
                     <a href="galeria.html" class="btn-ver-tudo">Ver tudo &rarr;</a>
                 </div>
@@ -256,26 +261,32 @@
                         </div>
                         <div class="campo">
                             <label for="entrega">Forma de entrega</label>
-                            <select id="entrega" name="entrega" required>
-                                <option value="">Escolha a forma de entrega</option>
-                                <option value="retirada">Retirar no local</option>
-                                <option value="delivery">Entrega (Delivery)</option>
-                            </select>
+                            <div class="caixa-select">
+                                <select id="entrega" name="entrega" required>
+                                    <option value="">Escolha a forma de entrega</option>
+                                    <option value="retirada">Retirar no local</option>
+                                    <option value="delivery">Entrega (Delivery)</option>
+                                </select>
                         </div>
                     </fieldset>
                     <div class="grupo-botoes">
-                        <button type="submit" class="btn-enviar">Encomenda</button>
+                        <button type="submit" class="btn-enviar">Encomendar</button>
                         <button type="reset" class="btn-apagar">Limpar</button>
                     </div>
                 </form>
             </section>  
            <!-- fim do form encomenda -->
             <section class="localizacao">
-                <img src="imagens/estabelecimento oficial 1.svg" alt="Fachada da confeitaria Destinos Doces">
-                <p>Destinos Doces - Unidade Ponta Negra</p>
-                <p>Rua Doutor Manoel Augusto Bezerra, 550 - Loja 03</p>
-                <p>Ponta Negra - Natal/RN</p>
-                <p>CEP: 59090-080</p>
+                <div class="conteudo-localizacao">
+                    <img class="selo-marca so-pc" src="imagens/carimbo_destinos_doces 1.svg" alt="Selo Destinos Doces">
+                    <div class="info-loja">
+                        <img src="imagens/estabelecimento oficial 1.svg" alt="Fachada da confeitaria Destinos Doces">
+                        <p>Destinos Doces - Unidade Ponta Negra</p>
+                        <p>Rua Doutor Manoel Augusto Bezerra, 550 - Loja 03</p>
+                        <p>Ponta Negra - Natal/RN</p>
+                        <p>CEP: 59090-080</p>
+                    </div>
+                </div>
             </section>
     </main> 
     <footer>
