@@ -1,0 +1,367 @@
+:root{
+       /*CORES*/
+    --cor-rosaclaro: #FFE6F0;
+    --cor-rosachoque: #FFB8D2;
+    --cor-vinho: #4C2334;
+    --cor-vermelha2: #AA1424;
+    --cor-vermelha: #C11B2C;
+    --cor-branca: #ffffff;
+    --cor-amarela: #8c5e00;
+    --cor-vinho-transparente: rgba(76, 35, 52, 0.16);
+    --cor-branca-transparente: rgba(255, 255, 255, 0.5);
+     /*FONTES*/
+    --fonte-titulo: 'Alike', serif;
+    --fonte-texto: 'Open Sans', sans-serif;
+    --fonte-form: 'Open Sans', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.secao-avaliacoes{
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 14px 28px 14px;
+    display: flex;
+    justify-content: center;
+}
+
+.bloco-rosa-externo{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--cor-rosachoque);
+    border-radius: 36px;
+    padding: 20px 16px 28px 16px;
+    position: relative;
+}
+
+.elipse-avaliacao{
+    background-color: var(--cor-vinho);
+    width: 215px;
+    height: 76px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: -24px;
+    position: relative;
+    z-index: 10;
+}
+
+.elipse-avaliacao h1{
+    color: var(--cor-rosachoque);
+    font-family: var(--fonte-titulo);
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 1.25;
+}
+
+.cartao-interno{
+    flex: 1;
+    background-color: var(--cor-rosaclaro);
+    border-radius: 30px;
+    padding: 36px 18px 24px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.resumo-nota{
+    text-align: center;
+}
+
+.numero-gigante{
+    font-family: var(--fonte-texto);
+    font-size: 3.4rem;
+    font-weight: 400;
+    color: var(--cor-vinho);
+    line-height: 1;
+    display: block;
+}
+
+.subtexto-avaliacoes{
+    font-size: 0.78rem;
+    color: var(--cor-vinho);
+    margin: 6px 0 4px 0;
+}
+
+.estrelas-amarelas{
+    color: var(--cor-amarela);
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+}
+
+.lista-barras{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 14px 0 18px 0;
+    padding: 0 8px;
+}
+
+.linha-barra{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.78rem;
+    color: var(--cor-vinho);
+    font-weight: 600;
+}
+
+.linha-barra span{
+    width: 78px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.trilho-barra{
+    flex: 1;
+    height: 8px;
+    background-color: var(--cor-vinho-transparente);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progresso-barra{
+    height: 100%;
+    background-color: var(--cor-vinho);
+    border-radius: 999px;
+    transition: width 0.4s ease;
+}
+
+.btn-escrever{
+    display: block;
+    margin: 0 auto;
+    background-color: var(--cor-vermelha2);
+    color: var(--cor-rosaclaro);
+    border: none;
+    border-radius: 999px;
+    padding: 10px 28px;
+    font-family: var(--fonte-texto);
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-escrever:hover{
+    background-color: var(--cor-vinho);
+    transform: scale(1.03);
+}
+
+.form-avaliacao{
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+    padding: 16px;
+    border: 1.5px solid var(--cor-rosachoque);
+    border-radius: 24px;
+    background-color: var(--cor-branca);
+}
+
+.form-avaliacao.aberto{
+    display: flex;
+}
+
+.mensagem-erro{
+    color: var(--cor-vermelha2);
+    font-size: 0.78rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.botoes-form-avaliacao{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.lista-comentarios{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card-comentario{
+    border: 1.5px solid var(--cor-rosachoque);
+    border-radius: 18px;
+    padding: 12px 14px;
+    background-color: var(--cor-branca-transparente);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card-comentario:hover, 
+.card-comentario:active{
+    transform: scale(1.02);
+    border-color: var(--cor-vinho);
+}
+
+.cabecalho-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.autor-info{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icone-avatar{
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: var(--cor-vinho-transparente);
+    color: var(--cor-vinho);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.autor-info strong{
+    color: var(--cor-vinho);
+    font-size: 0.92rem;
+}
+
+.estrelas-card{
+    color: #8c5e00;
+    font-size: 0.95rem;
+    letter-spacing: 2px;
+}
+
+.card-comentario p{
+    color: var(--cor-vinho);
+    font-size: 0.78rem;
+    line-height: 1.35;
+    padding-left: 36px;
+}
+
+/*RESPONSIVIDADE TABLET*/
+@media (min-width: 768px) {
+    .secao-avaliacoes{
+        padding: 40px 32px 48px 32px;
+    }
+    .bloco-rosa-externo{
+        max-width: 680px;
+        padding: 32px 32px 40px 32px;
+    }
+    .elipse-avaliacao{
+        width: 270px;
+        height: 90px;
+        margin: 0 auto -30px auto;
+    }
+    .elipse-avaliacao h1{
+        font-size: 19px;
+    }
+    .cartao-interno{
+        padding: 52px 40px 40px 40px;
+        gap: 32px;
+        justify-content: flex-start;
+    }
+    .numero-gigante{
+        font-size: 4.2rem;
+    }
+    .subtexto-avaliacoes{
+        font-size: 0.92rem;
+    }
+    .estrelas-amarelas{
+        font-size: 1.8rem;
+    }
+    .lista-barras{
+        max-width: 480px;
+        margin: 18px auto 24px auto;
+        gap: 12px;
+    }
+    .linha-barra{
+        font-size: 0.9rem;
+    }
+    .btn-escrever{
+        font-size: 0.92rem;
+    }
+    .lista-comentarios{
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+    .card-comentario{
+        padding: 20px 24px;
+    }
+    .autor-info strong{
+        font-size: 1.05rem;
+    }
+    .card-comentario p{
+        font-size: 0.95rem;
+    }
+}
+
+/* RESPONSIVIDADE NOT/COMPUTADOR*/
+@media (min-width: 1024) {
+    .secao-avaliacoes{
+        padding: 48px 40px 64px 40px;
+        justify-content: flex-start;
+    }
+    .bloco-rosa-externo{
+        flex: 0 1 auto;
+        width: 100%;
+        max-width: 1040;
+        padding: 36px 40px 44px 40px;
+    }
+    .elipse-avaliacao{
+        width: 300px;
+        height: 94px;
+        margin: 0 auto -32px auto;
+    }
+    .elipse-avaliacao h1{
+        font-size: 20px;
+    }
+    .cartao-interno{
+        flex: 0 1 auto;
+        display: grid;
+        grid-template-columns: 360px 1fr;
+        gap: 36px;
+        align-items: start;
+        padding: 56px 40px 40px 40px;
+    }
+    .coluna-resumo{
+        background-color: var(--cor-branca);
+        padding: 28px 24px;
+        border-radius: 24px;
+        border: 1.5px solid var(--cor-rosachoque);
+        position: sticky;
+        top: 90px;
+    }
+    .lista-barras{
+        max-width: 100%;
+        margin: 20px 0 24px 0;
+    }
+    .lista-comentarios{
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+    .card-comentario{
+        background-color: var(--cor-branca);
+        padding: 20px 24px;
+    }
+    .card-comentario p{
+        font-size: 0.92rem;
+    }
+}
+

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliações - Destinos Doces</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alike&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/avaliacoes.css">
+</head>
+<body>
+     <header class="cabecalho">
+        <a  href="index.html" aria-label="Destinos Doces - início">
+            <img id="logo" src="imagens/logo_doces.svg" alt="Destinos Doces" width="120" height="62"/>
+        </a>
+        
+        <nav class="navbar">
+            <ul>
+                <!-- aparece apenas no celular -->
+                <li class="so-celular">
+                    <a href="index.html#encomenda" aria-label="Ir para encomenda">
+                    <img class="icone-sacola" src="imagens/shopping_bag.svg" alt="Fazer encomenda"> 
+                    </a>
+                </li>
+                <li class="so-celular">
+                    <a href="avaliacoes.html" aria-label="Ver avaliações">
+                        <img id="icone-estrela" src="imagens/estrela.svg" alt="Ver avaliações">
+                    </a>
+                </li>
+                <!-- aparece apenas no tablet e computador -->
+                <li class="so-pc"><a href="index.html">Início</a></li>
+                <li class="so-pc"><a href="templates/cardapio.html">Explorar Cardápio</a></li>
+                <li class="so-pc"><a href="encomenda.html">Montar Pedido</a></li>
+                <li class="so-pc"><a href="avaliacoes.html">Avaliação</a></li>
+                <li class="so-pc"><a href="historia.html">Nossa História</a></li>
+
+            </ul>
+        </nav>
+     </header>
+     <main>
+        <section class="secao-avaliacoes">
+            <div class="bloco-rosa-externo">
+                <div class="elipse-avaliacao">
+                    <h1>Avaliação dos <br> nossos clientes</h1>
+                </div>
+
+                <div class="cartao-interno">
+                    <div class="coluna-resumo">
+                        <div class="resumo-nota">
+                            <span id="notaGeral" class="numero-gigante">4.9</span>
+                            <p class="subtexto-avaliacoes">Baseado em <span id="totalAvaliacoes">128</span> avaliações</p>
+                            <div id="estrelasGerais" class="estrelas-amarelas" aria-hidden="true">★★★★★</div>
+                        </div>
+                        <div class="lista-barras">
+                            <div class="linha-barra">
+                                <span>5 estrelas</span>
+                                <div class="trilho-barra">
+                                    <div id="barra5" class="progresso-barra" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="linha-barra">
+                                <span>4 estrelas</span>
+                                <div class="trilho-barra">
+                                    <div id="barra4" class="progresso-barra" style="width: 60%;"></div>
+                                </div>
+                            </div>
+                             <div class="linha-barra">
+                                <span>3 estrelas</span>
+                                <div class="trilho-barra">
+                                    <div id="barra3" class="progresso-barra" style="width: 45%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" id="btnAbrirForm" class="btn-escrever">Escrever uma avaliação</button>
+
+                        <form id="formAvaliacao" class="form-avaliacao" novalidate>
+
+                            <div class="campo">
+                                <label for="nomeCliente">Seu nome</label>
+                                <input type="text" id="nomeCliente" name="nome" placeholder="Ex: Ana Maria">
+                            </div>
+
+                            <div class="campo">
+                                <label for="notaCliente">Sua Nota</label>
+                                <div class="caixa-select">
+                                    <select id="notaCliente" name="nota">
+                                        <option value="5" aria-hidden="true">★★★★★ (5 estrelas)</option>
+                                        <option value="4" aria-hidden="true">★★★★☆ (4 estrelas)</option>
+                                        <option value="3" aria-hidden="true">★★★☆☆ (3 estrelas)</option>
+                                        <option value="2" aria-hidden="true">★★☆☆☆ (2 estrelas)</option>
+                                        <option value="1" aria-hidden="true">★☆☆☆☆ (1 estrela)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="campo">
+                                <label for="comentarioCliente">Seu comentário</label>
+                                <textarea id="comentarioCliente" name="comentario" rows="3" placeholder="Conte o que achou dos nossos doces..."></textarea>
+                            </div>
+                            <div id="erroForm" class="mensagem-erro"></div>
+
+                            <div class="botoes-form-avaliacao">
+                                <button type="submit" class="btn-enviar">Publicar</button>
+                                <button type="button" id="btnCancelarForm" class="btn-apagar">Cancelar</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div id="listaComentarios" class="lista-comentarios">
+                        <article class="card-comentario">
+                            <div class="cabecalho-card">
+                                <div class="autor-info">
+                                    <div class="icone-avatar" aria-hidden="true">👤</div>
+                                    <strong>Maria</strong>
+                                </div>
+                                <span class="estrelas-card" aria-hidden="true">★★★★★</span>
+                            </div>
+                            <p>Os doces tradicionais são ótimos</p>
+                        </article>
+
+                        <article class="card-comentario">
+                            <div class="cabecalho-card">
+                                <div class="autor-info">
+                                    <div class="icone-avatar" aria-hidden="true">👤</div>
+                                    <strong>Cris</strong>
+                                </div>
+                                <span class="estrelas-card" aria-hidden="true">★★★★★</span>
+                            </div>
+                            <p>O brigadeiro estava perfeito, chegou na hora!</p>
+                        </article>
+
+                        <article class="card-comentario">
+                            <div class="cabecalho-card">
+                                <div class="autor-info">
+                                    <div class="icone-avatar" aria-hidden="true">👤</div>
+                                    <strong>Luciana</strong>
+                                </div>
+                                <span class="estrelas-card" aria-hidden="true">★★★★★</span>
+                            </div>
+                            <p>Amei! Encomenda chegou certinha e sabor incrível.</p>
+                        </article>
+                    </div>
+
+                </div>    
+            </div>
+
+        </section>
+     </main>    
+    <footer>
+        <p>Instagram @Destinosdoces</p>
+        <p>Destinos Doces • © 2026 • Natal - RN</p>
+    </footer>
+
+    <script src="js/avaliacoes.js"></script>
+
+</body>
+</html>
