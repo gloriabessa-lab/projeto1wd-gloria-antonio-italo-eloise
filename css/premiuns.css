@@ -6,10 +6,10 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #f8eeee;
-    color: #4b1427;
+    color: #d97a9c;
 }
 header {
-    background-color: #720027;
+    background-color: #ff82ae;
     color: white;
     padding: 20px;
     display: flex;
@@ -17,13 +17,13 @@ header {
     align-items: center;
 }
 header nav a {
-    color: white;
+    color: rgb(63, 26, 26);
     text-decoration: none;
     margin-left: 15px;
 }
 .banner {
-    background-color: #720027;
-    color: white;
+    background-color: #ee78a1;
+    color: rgb(71, 25, 25);
     padding: 50px 30px;
     display: flex;
     justify-content: space-between;
@@ -71,7 +71,7 @@ input, select, textarea {
     border-radius: 5px;
 }
 button {
-    background-color: #720027;
+    background-color: #f77da7;
     color: white;
     border: none;
     padding: 12px 20px;
@@ -82,7 +82,7 @@ button:hover {
     background-color: #a52a50;
 }
 footer {
-    background-color: #720027;
+    background-color: #f46e9d;
     color: white;
     text-align: center;
     padding: 25px;
@@ -109,7 +109,7 @@ h1, h2, h3, .titulo-serifa {
     font-weight: 500;
 }
 header, .banner {
-    background-color: var(--vinho-escuro);
+    background-color: #ef9cb9;
     padding-left: 8%;
     padding-right: 8%;
 }

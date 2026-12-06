@@ -7,19 +7,34 @@
   <link rel="stylesheet" href="../CSS/cardapio.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#topo" class="brand">
-        <span class="brand-logo">Destinos Doces</span>
-        <span class="brand-sub">Pâtisserie Artesanal</span>
-      </a>
-      <nav class="main-nav" aria-label="Navegação principal">
-        <a href="#cardapio">Nosso cardápio</a>
-        <a href="#pedido">Monte seu pedido</a>
-      </nav>
-      <a href="tel:+558449028922" class="phone-pill">(84) 4902-8922</a>
-    </div>
-  </header>
+<header class="cabecalho">
+        <a  href="index.html" aria-label="Destinos Doces - início">
+            <img id="logo" src="../imagens/logo_doces.svg" alt="Destinos Doces" width="120" height="62"/>
+        </a>
+        
+        <nav class="navbar">
+            <ul>
+                <!-- aparece apenas no celular -->
+                <li class="so-celular">
+                    <a href="#encomenda" aria-label="Ir para encomenda">
+                    <img class="icone-sacola" src="../imagens/shopping_bag.svg" alt="Fazer encomenda"> 
+                    </a>
+                </li>
+                <li class="so-celular">
+                    <a href="avaliacoes.html" aria-label="Ver avaliações">
+                        <img id="icone-estrela" src="../imagens/estrela.svg" alt=Ver avaliações>
+                    </a>
+                </li>
+                <!-- aparece apenas no tablet e computador -->
+                <li class="so-pc"><a href="index.html">Início</a></li>
+                <li class="so-pc"><a href="cardapio.html">Explorar Cardápio</a></li>
+                <li class="so-pc"><a href="encomenda.html">Montar Pedido</a></li>
+                <li class="so-pc"><a href="avaliacoes.html">Avaliação</a></li>
+                <li class="so-pc"><a href="historia.html">Nossa História</a></li>
+
+            </ul>
+        </nav>
+    </header>
   <main id="topo">
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
@@ -142,34 +157,6 @@
       </div>
     </div>
   </footer>
-  <header class="cabecalho">
-        <a  href="index.html" aria-label="Destinos Doces - início">
-            <img id="logo" src="../imagens/logo_doces.svg" alt="Destinos Doces" width="120" height="62"/>
-        </a>
-        
-        <nav class="navbar">
-            <ul>
-                <!-- aparece apenas no celular -->
-                <li class="so-celular">
-                    <a href="#encomenda" aria-label="Ir para encomenda">
-                    <img class="icone-sacola" src="../imagens/shopping_bag.svg" alt="Fazer encomenda"> 
-                    </a>
-                </li>
-                <li class="so-celular">
-                    <a href="avaliacoes.html" aria-label="Ver avaliações">
-                        <img id="icone-estrela" src="../imagens/estrela.svg" alt=Ver avaliações>
-                    </a>
-                </li>
-                <!-- aparece apenas no tablet e computador -->
-                <li class="so-pc"><a href="index.html">Início</a></li>
-                <li class="so-pc"><a href="cardapio.html">Explorar Cardápio</a></li>
-                <li class="so-pc"><a href="encomenda.html">Montar Pedido</a></li>
-                <li class="so-pc"><a href="avaliacoes.html">Avaliação</a></li>
-                <li class="so-pc"><a href="historia.html">Nossa História</a></li>
-
-            </ul>
-        </nav>
-    </header>
     <footer>
         <p>Instagram @Destinosdoces</p>
         <p>Destinos Doces • © 2026 • Natal - RN</p>
