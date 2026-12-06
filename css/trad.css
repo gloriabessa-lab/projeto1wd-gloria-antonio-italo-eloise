@@ -36,40 +36,49 @@ body {
 }
 
 /* Menu */
-
-/* Menu */
-.navbar {
-    background: var(--cor-rosachoque);
-    padding: 10px 30px;
-    border-radius: 15px;
+.cabecalho{
     display: flex;
+    background-color: var(--cor-vinho);
     justify-content: space-between;
     align-items: center;
-    min-height: 85px;
-    gap: 20px;
+    height: 34px;
+    padding: 0 12px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
-
-.logo img {
-    width: 230px;
-    height: 70px;
-    object-fit: contain;
-    display: block;
+.navbar ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    list-style-type: none;
 }
-
-.menu {
+.navbar a{
     display: flex;
     align-items: center;
-    gap: 30px;
-    list-style: none;
+    justify-content: center;
 }
-
-.menu a {
-    color: var(--cor-vinho);
-    text-decoration: none;
-    font-family: var(--fonte-titulo);
-    white-space: nowrap;
+.navbar a img{
+    transition: 0.2s;
 }
-
+.navbar a:hover img{
+    transform: scale(1.15);
+}
+.icone-sacola{
+    width: auto;
+    height: 15px;
+}
+#icone-estrela{
+    width: auto;
+    height: 18px;  
+}
+#logo{
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 7px;
+    margin-left: -26px;
+}
 /* Destaque */
 .destaque {
     margin-top: 35px;
@@ -250,118 +259,136 @@ thead {
     color: var(--cor-branca);
 }
 
-/* Formulário */
-.formulario {
+/* Rodapé */
+footer{
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    font-family: var(--fonte-form);
-}
-
-.formulario h3 {
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-vinho);
+    color: var(--cor-rosachoque);
+    font-family: var(--fonte-texto);
     text-align: center;
-    font-family: var(--fonte-titulo);
-    font-size: 22px;
+    height: 34px;
+    padding: 0px 12px;
+    font-size: 0.65rem;
+    line-height: 1.2;
 }
-
-.formulario label {
+footer p{
+    margin: 0;
     font-weight: 600;
 }
+/*responsividade*/
+/*TABLET*/
+@media (min-width: 768px) {
+    .so-celular {display: none;}
+    .so-pc {display: block;}
 
-.formulario input,
-.formulario select {
-    padding: 11px;
-    border: 1px solid var(--cor-vinho);
-    border-radius: 10px;
-    font-family: var(--fonte-form);
-}
-
-.formulario .botao {
-    margin-top: 10px;
-}
-
-/* Rodapé */
-footer {
-    background: var(--cor-vinho);
-    color: var(--cor-branca);
-    padding: 35px 25px;
-    border-radius: 25px;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1.4fr;
-    gap: 25px;
-}
-
-.logo-rodape {
-    text-align: center;
-    font-family: var(--fonte-titulo);
-    font-size: 27px;
-    border-right: 1px solid var(--cor-branca);
-}
-
-.logo-rodape span {
-    font-size: 50px;
-}
-
-footer h2 {
-    margin-bottom: 15px;
-    font-family: var(--fonte-titulo);
-    font-size: 23px;
-}
-
-.links-rodape {
-    border-right: 1px solid var(--cor-branca);
-}
-
-.links-rodape ul {
-    list-style: none;
-}
-
-.links-rodape a {
-    color: var(--cor-branca);
-    text-decoration: none;
-    line-height: 1.5;
-}
-
-.contatos dl {
-    line-height: 1.5;
-}
-
-/* Responsividade */
-@media (max-width: 750px) {
+    .cabeçalho{
+        height: 60px;
+        padding: 0 24px;
+    }
+    #logo{
+        padding: 0;
+        margin: 0;
+        height: 52px;
+        width: auto;
+    }
+    .navbar ul{
+        gap: 0;
+    }
+    .navbar li.so-pc + li.so-pc{
+        border-left: 1px solid var(--cor-rosachoque);
+        padding-left: 10px;
+        margin-left: 10px;
+    }
+    .navbar a{
+        color: var(--cor-rosaclaro);
+        text-decoration: none;
+        font-size: 11px;
+        font-weight: 600;
+        transition: 0.2s;
+    }
+    .navbar a:hover{
+        color: var(--cor-rosachoque);
+    }
+    footer{
+        height: 48px;
+        font-size: 0.78rem;
+    }
+        /* Destaque */
     .destaque {
-        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
     }
 
-    .imagens-destaque,
+    .imagens-destaque {
+        width: 50%;
+        height: 220px;
+    }
+
+    .imagens-destaque img {
+        height: 125px;
+    }
+
     .texto-destaque {
-        width: 100%;
+        width: 50%;
     }
 
+    .texto-destaque h1 {
+        font-size: 27px;
+    }
+
+    .texto-destaque p {
+        font-size: 13px;
+    }
+
+    /* Produtos */
     .grade-produtos {
         grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
+        gap: 20px;
     }
 
-    .conteudo-encomendas,
-    footer {
+    .card img {
+        height: 180px;
+    }
+
+    /* Encomendas */
+    .conteudo-encomendas {
         grid-template-columns: 1fr;
     }
 
-    .logo-rodape,
-    .links-rodape {
-        border-right: none;
-        border-bottom: 1px solid var(--cor-branca);
-        padding-bottom: 15px;
-    }
 }
-
-@media (max-width: 480px) {
-    .navbar {
-        flex-direction: column;
-        gap: 15px;
+/* responsividade NOT/COMPUTADOR */
+@media(min-width: 1024px) {
+    .cabecalho{
+        height: 68px;
+        padding: 0 50px;
+    }
+    #logo{
+        height: 58px;
+    }
+    .navbar li.so-pc + li.so-pc{
+        padding-left: 18px;
+        margin-left: 18px;
+    }
+    .navbar a{
+        font-size: 14px;
+    }
+    footer{
+        height: 54px;
+        font-size: 0.85rem;
+    }
+        .destaque {
+        gap: 30px;
     }
 
     .grade-produtos {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(3, 1fr);
     }
+
+    .conteudo-encomendas {
+        grid-template-columns: 1fr 1fr;
+    }
+
 }
