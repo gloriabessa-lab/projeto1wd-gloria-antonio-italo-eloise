@@ -39,15 +39,15 @@
     <main>
          <!-- inicio do form encomenda -->
             <section id="encomenda"  class="encomenda">
-                <div class="cabecalho-encomenda">
+                <div id="cabecalho-encomenda">
                     <h2>Faça a sua encomenda</h2>
                     <p class="subtitulo-encomenda">Preencha o formulário e entraremos em contato em até 2 horas para confirmar o seu pedido.</p>
-                    <ul class="avisos-encomenda">
+                    <ul id="avisos-encomenda">
                         <li> <img src="imagens/checagem.svg" alt="">Encomendas realizadas em até 48 horas de antecedência.</li>
                         <li> <img src="imagens/checagem.svg" alt="">Entregamos em toda a região metropolitana.</li>
                     </ul>
                 </div>
-                <form action="/enviar-encomenda" method="post" id="form-encomenda">
+                <form action="/enviar-encomenda" method="post" id="form-encomenda" novalidate>
                     <fieldset>
                         <legend>Faça a sua encomenda</legend>
                         <div class="campo">
@@ -57,7 +57,7 @@
                         <!-- categorias -->
                         <div class="campo">
                             <span class="titulo-grupo">Categorias</span>
-                            <div class="caixa-categorias">
+                            <div id="caixa-categorias">
                                 <!-- categoria_1: doces tradicionais -->
                                 <div class="item-categoria">
                                     
@@ -66,23 +66,23 @@
                                       
                                     <div class="sub-opcoes">
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="trad-1" name="doces[]" value="Brigadeiro Clássico de Colher - R$ 3,00">
+                                            <input type="checkbox" id="trad-1" name="doces[]" value="3.00">
                                             <label for="trad-1">Brigadeiro Clássico de Colher - <strong>R$ 3,00 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="trad-2" name="doces[]" value="Beijinho de Coco Queimado - R$ 3,00">
+                                            <input type="checkbox" id="trad-2" name="doces[]" value="3.00">
                                             <label for="trad-2">Beijinho de Coco Queimado - <strong>R$ 3,00 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="trad-3" name="doces[]" value="Cajuzinho Artesanal - R$ 3,50">
+                                            <input type="checkbox" id="trad-3" name="doces[]" value="3.50">
                                             <label for="trad-3">Cajuzinho Artesanal - <strong>R$ 3,50 (unidade)</strong></label>
                                         </div>  
                                          <div class="linha-doce">
-                                            <input type="checkbox" id="trad-4" name="doces[]" value="Casadinho Afetivo - R$ 3,50">
+                                            <input type="checkbox" id="trad-4" name="doces[]" value="3.50">
                                             <label for="trad-4">Casadinho Afetivo - <strong>R$ 3,50 (unidade)</strong></label>
                                         </div>  
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="trad-5" name="doces[]" value="Quindim Brilhante - R$ 4,50">
+                                            <input type="checkbox" id="trad-5" name="doces[]" value="4.50">
                                             <label for="trad-5">Quindim Brilhante - <strong>R$ 4,50 (unidade)</strong></label>
                                         </div>  
                                     </div>
@@ -96,23 +96,23 @@
                             
                                     <div class="sub-opcoes"> 
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="prem-1" name="doces[]" value="Brigadeiro Belga Callebaut - R$ 5,50">
+                                            <input type="checkbox" id="prem-1" name="doces[]" value="5.50">
                                             <label for="prem-1">Brigadeiro Belga Callebaut - <strong>R$ 5,50 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="prem-2" name="doces[]" value="Bombom Aberto de Morango Fresco - R$ 6,50">
+                                            <input type="checkbox" id="prem-2" name="doces[]" value="6.50">
                                             <label for="prem-2">Bombom Aberto de Morango Fresco - <strong>R$ 6,50 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="prem-3" name="doces[]" value="Ninho Trufado com Nutella - R$ 5,50">
+                                            <input type="checkbox" id="prem-3" name="doces[]" value="5.50">
                                             <label for="prem-3">Ninho Trufado com Nutella - <strong>R$ 5,50 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="prem-4" name="doces[]" value="Esfera de Pistache Siciliano - R$ 7,00">
+                                            <input type="checkbox" id="prem-4" name="doces[]" value="7.00">
                                             <label for="prem-4">Esfera de Pistache Siciliano - <strong>R$ 7,00 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="prem-5" name="doces[]" value="Camafeu de Nozes Caramelizado - R$ 6,50">
+                                            <input type="checkbox" id="prem-5" name="doces[]" value="6.50">
                                             <label for="prem-5">Camafeu de Nozes Caramelizado - <strong>R$ 6,50 (unidade)</strong></label>
                                         </div>
                                     </div>
@@ -126,23 +126,23 @@
                                 
                                     <div class="sub-opcoes">
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="est-1" name="doces[]" value="Macaron Francês - R$ 7,50">
+                                            <input type="checkbox" id="est-1" name="doces[]" value="7.50">
                                             <label for="est-1">Macaron Francês - <strong>R$ 7,50 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="est-2" name="doces[]" value="Cannoli Siciliano - R$ 9,00">
+                                            <input type="checkbox" id="est-2" name="doces[]" value="9.00">
                                             <label for="est-2">Cannoli Siciliano - <strong>R$ 9,00 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="est-3" name="doces[]" value="Alfajor Porteño - R$ 8,00">
+                                            <input type="checkbox" id="est-3" name="doces[]" value="8.00">
                                             <label for="est-3">Alfajor Porteño - <strong>R$ 8,00 (unidade)</strong></label>
                                         </div>
                                          <div class="linha-doce">
-                                            <input type="checkbox" id="est-4" name="doces[]" value="Pastel de Belém - R$ 8,50">
+                                            <input type="checkbox" id="est-4" name="doces[]" value="8.50">
                                             <label for="est-4">Pastel de Belém - <strong>R$ 8,50 (unidade)</strong></label>
                                         </div>
                                         <div class="linha-doce">
-                                            <input type="checkbox" id="est-5" name="doces[]" value="Mochi de Matchá com Chocolate Branco - R$ 9,50">
+                                            <input type="checkbox" id="est-5" name="doces[]" value="9.50">
                                             <label for="est-5">Mochi de Matchá com Chocolate Branco - <strong>R$ 9,50 (unidade)</strong></label>
                                         </div>
                                     </div>
@@ -174,8 +174,13 @@
                                     <option value="retirada">Retirar no local</option>
                                     <option value="delivery">Entrega (Delivery)</option>
                                 </select>
-                        </div>
+                            </div>
+                        </div>    
                     </fieldset>
+
+                    <p id="erroEncomenda" class="mensagem-erro"></p>
+                    <p id="sucessoEncomenda" class="mensagem-sucesso"></p>
+
                     <div class="grupo-botoes">
                         <button type="submit" class="btn-enviar">Encomendar</button>
                         <button type="reset" class="btn-apagar">Limpar</button>
@@ -188,5 +193,8 @@
         <p>Instagram @Destinosdoces</p>
         <p>Destinos Doces • © 2026 • Natal - RN</p>
     </footer>
+
+    <script src="js/encomenda.js"></script>
+
 </body>
 </html>

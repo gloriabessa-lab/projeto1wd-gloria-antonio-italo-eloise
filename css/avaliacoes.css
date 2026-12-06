@@ -27,7 +27,7 @@ main{
     flex-direction: column;
 }
 
-.secao-avaliacoes{
+#secao-avaliacoes{
     flex: 1;
     flex-direction: column;
     align-items: center;
@@ -36,7 +36,7 @@ main{
     justify-content: center;
 }
 
-.bloco-rosa-externo{
+#bloco-rosa-externo{
     flex: 1;
     display: flex;
     flex-direction: column;
@@ -48,7 +48,7 @@ main{
     position: relative;
 }
 
-.elipse-avaliacao{
+#elipse-avaliacao{
     background-color: var(--cor-vinho);
     width: 215px;
     height: 76px;
@@ -62,7 +62,7 @@ main{
     z-index: 10;
 }
 
-.elipse-avaliacao h1{
+#elipse-avaliacao h1{
     color: var(--cor-rosachoque);
     font-family: var(--fonte-titulo);
     font-weight: normal;
@@ -70,7 +70,7 @@ main{
     line-height: 1.25;
 }
 
-.cartao-interno{
+#cartao-interno{
     flex: 1;
     background-color: var(--cor-rosaclaro);
     border-radius: 30px;
@@ -79,7 +79,7 @@ main{
     flex-direction: column;
     gap: 20px;
 }
-.resumo-nota{
+#resumo-nota{
     text-align: center;
 }
 
@@ -104,7 +104,7 @@ main{
     letter-spacing: 4px;
 }
 
-.lista-barras{
+#lista-barras{
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -253,24 +253,28 @@ main{
     padding-left: 36px;
 }
 
+.lista-comentários:not(.mostrar-todos) .card-comentario:nth-child(n+4){
+    display: none;
+}
+
 /*RESPONSIVIDADE TABLET*/
 @media (min-width: 768px) {
-    .secao-avaliacoes{
+    #secao-avaliacoes{
         padding: 40px 32px 48px 32px;
     }
-    .bloco-rosa-externo{
+    #bloco-rosa-externo{
         max-width: 680px;
         padding: 32px 32px 40px 32px;
     }
-    .elipse-avaliacao{
+    #elipse-avaliacao{
         width: 270px;
         height: 90px;
         margin: 0 auto -30px auto;
     }
-    .elipse-avaliacao h1{
+    #elipse-avaliacao h1{
         font-size: 19px;
     }
-    .cartao-interno{
+    #cartao-interno{
         padding: 52px 40px 40px 40px;
         gap: 32px;
         justify-content: flex-start;
@@ -284,7 +288,7 @@ main{
     .estrelas-amarelas{
         font-size: 1.8rem;
     }
-    .lista-barras{
+    #lista-barras{
         max-width: 480px;
         margin: 18px auto 24px auto;
         gap: 12px;
@@ -313,25 +317,25 @@ main{
 
 /* RESPONSIVIDADE NOT/COMPUTADOR*/
 @media (min-width: 1024) {
-    .secao-avaliacoes{
+    #secao-avaliacoes{
         padding: 48px 40px 64px 40px;
         justify-content: flex-start;
     }
-    .bloco-rosa-externo{
+    #bloco-rosa-externo{
         flex: 0 1 auto;
         width: 100%;
         max-width: 1040;
         padding: 36px 40px 44px 40px;
     }
-    .elipse-avaliacao{
+    #elipse-avaliacao{
         width: 300px;
         height: 94px;
         margin: 0 auto -32px auto;
     }
-    .elipse-avaliacao h1{
+    #elipse-avaliacao h1{
         font-size: 20px;
     }
-    .cartao-interno{
+    #cartao-interno{
         flex: 0 1 auto;
         display: grid;
         grid-template-columns: 360px 1fr;
@@ -339,7 +343,7 @@ main{
         align-items: start;
         padding: 56px 40px 40px 40px;
     }
-    .coluna-resumo{
+    #coluna-resumo{
         background-color: var(--cor-branca);
         padding: 28px 24px;
         border-radius: 24px;
@@ -347,7 +351,7 @@ main{
         position: sticky;
         top: 90px;
     }
-    .lista-barras{
+    #lista-barras{
         max-width: 100%;
         margin: 20px 0 24px 0;
     }
