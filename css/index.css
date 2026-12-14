@@ -19,7 +19,12 @@
 body{
     background-color: var(--cor-rosaclaro);
     font-family: var(--fonte-texto);
-
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main{
+    flex: 1;
 }
 .cabecalho{
     display: flex;
@@ -639,7 +644,7 @@ input:focus, select:focus, textarea:focus{
 }
 .btn-apagar:hover{
     background-color: var(--cor-rosachoque);
-    color: var(vinho);
+    color: var(--cor-vinhovinho);
 }
 .campo-invalido {
     border: 2px solid var(--cor-vermelha2) !important;
@@ -668,6 +673,9 @@ input:focus, select:focus, textarea:focus{
 
 html{
     scroll-behavior: smooth;
+}
+#encomenda{
+    scroll-margin-top: 44px;
 }
 .so-celular{
     display: block;
@@ -730,6 +738,13 @@ footer{
     font-size: 0.65rem;
     line-height: 1.2;
 }
+footer a {
+    color: var(--cor-rosachoque);
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
 footer p{
     margin: 0;
     font-weight: 600;
@@ -741,7 +756,7 @@ footer p{
     .so-celular {display: none;}
     .so-pc {display: block;}
 
-    .cabeçalho{
+    .cabecalho{
         height: 60px;
         padding: 0 24px;
     }
@@ -914,7 +929,7 @@ footer p{
     #cabecalho-encomenda h2{
         font-size: 2.1rem;
     }
-    .subtitulo-encomenda, .avisos-encomenda li{
+    .subtitulo-encomenda, #avisos-encomenda li{
         font-size: 0.88rem;
     }
     #form-encomenda{
@@ -1030,10 +1045,13 @@ footer p{
         gap: 28px;
     }
     #secao-cardapio h2{
-        max-width: 1140px;
+        width: 100%;
+        max-width: 100%;
+        text-align: left;
         font-size: 26px;
     }
     #secao-cardapio > div{
+        width: 30%;
         max-width: 360px;
         height: 155px;
     }
@@ -1085,14 +1103,14 @@ footer p{
        display: none;
     }
     .info-loja img{
-        max-width: 500x;
+        max-width: 500px;
         max-width: 100%;
     }
     .info-loja p{
-        max-width: 480x;
+        max-width: 480px;
         font-size: 0.9rem;
     }
-    .footer{
+    footer{
         height: 54px;
         font-size: 0.85rem;
     }
@@ -1101,7 +1119,7 @@ footer p{
         margin: 50px auto 70px auto;
         padding: 48px 56px;
     }
-    #cabecalho-encomenda{
+    #cabecalho-encomenda h2{
         font-size: 2.4rem;
     }
 }
