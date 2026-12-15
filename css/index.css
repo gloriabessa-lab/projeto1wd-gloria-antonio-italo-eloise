@@ -102,7 +102,7 @@ main{
     margin: 4px 0 0 0;
 }
 
-.botoes-inicio{
+.botoes-inicio.so-celular{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -802,6 +802,9 @@ footer p{
         text-align: left;
         padding: 12px 0 0 0;
     }
+    .botoes-inicio.so-celular{
+        display: none;
+    }
     .inicio-site h1{
         font-size: 3.5rem;
         line-height: 1.1;
@@ -985,6 +988,9 @@ footer p{
         font-size: 3rem;
         white-space: nowrap;
         line-height: 1.15;
+    }
+     .botoes-inicio.so-celular{
+        display: none;
     }
     .bloco-texto-inicio{
         width: 100%;
