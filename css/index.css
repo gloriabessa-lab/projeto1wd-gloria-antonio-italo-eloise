@@ -697,6 +697,7 @@ html{
     z-index: 1;
 }
 .localizacao::before{
+    display: none;
     content: "";
     position: absolute;
     top: 12px;
@@ -705,6 +706,9 @@ html{
     height: 195px;
     background-color: var(--cor-vinho);
     z-index: -1;
+}
+.localizacao .selo-marca{
+    display: none;
 }
 .localizacao img{
     display: block;
@@ -891,6 +895,7 @@ footer p{
         padding: 45px 32px 55px 32px;
     }
     .localizacao::before{
+        display: block;
         top: 0;
         right: 0;
         width: 44%;
@@ -904,7 +909,8 @@ footer p{
         margin: 0 auto;
         gap: 30px;
     }
-    .selo-marca{
+    .localizacao .selo-marca{
+        display: block;
         width: 230px;
         height: auto;
     }
@@ -1079,20 +1085,20 @@ footer p{
        top: 0;
        right: 0px;
        left: auto;
-       width: 36%;
+       width: 480px; 
        height: 245px;
     }
     .conteudo-localizacao{
         display: flex;
         align-items: center;
         justify-content: space-between;
-        max-width: 100%;
+        max-width: 1200px; 
         margin: 0;
     }
-    .selo-marca{
+    .localizacao .selo-marca{
         width: 300px;
         padding: 0;
-        margin-right: 20px;
+        margin: 0 auto; 
     }
     .info-loja{
         position: static;
@@ -1103,7 +1109,7 @@ footer p{
        display: none;
     }
     .info-loja img{
-        max-width: 500px;
+        width: 480px;
         max-width: 100%;
     }
     .info-loja p{
