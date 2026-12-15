@@ -148,6 +148,7 @@ main{
     max-width: 100%;
     height: auto;
     display: block;
+    border-radius: 16px;
 }
 .secao-topo{
     padding-bottom: 30px;
